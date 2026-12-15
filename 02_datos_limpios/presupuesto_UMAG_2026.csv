@@ -1,0 +1,71 @@
+﻿sigla,anio,tipo,codigo_item,nivel,concepto,monto_miles_pesos,monto_original,unidad_original,version_presupuesto,fuente,archivo_origen
+UMAG,2026,INGRESO,1,1,Ingresos de Operación,21326000.0,21326000,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,INGRESO,1.1,2,Venta de Bienes y Servicios,1809000.0,1809000,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,INGRESO,1.2,2,Renta de Inversiones,260000.0,260000,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,INGRESO,1.3,2,Aranceles de Matrícula,19257000.0,19257000,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,INGRESO,1.3.1,3,Derechos Básicos de Matrícula,763000.0,763000,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,INGRESO,1.3.2,3,Aranceles por Pago Directo,18269000.0,18269000,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,INGRESO,1.3.3,3,Aranceles de Postgrado,225000.0,225000,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,INGRESO,2,1,Venta de Activos,8600.0,8600,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,INGRESO,2.1,2,Activos Físicos,0.0,0,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,INGRESO,2.2,2,Activos Financieros,8600.0,8600,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,INGRESO,3,1,Transferencias,15125000.0,15125000,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,INGRESO,3.1,2,Del Sector Privado,1057000.0,1057000,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,INGRESO,3.2,2,De Organismos del Sector Público y Entidades Públicas,14068000.0,14068000,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,INGRESO,4,1,Endeudamiento,21550000.0,21550000,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,INGRESO,4.1,2,Interno,20000000.0,20000000,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,INGRESO,4.2,2,Externo,0.0,0,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,INGRESO,4.3,2,Proveedores,1550000.0,1550000,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,INGRESO,5,1,Financiamiento Fiscal,3045000.0,3045000,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,INGRESO,5.1,2,Aporte Fiscal Directo,2845000.0,2845000,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,INGRESO,5.2,2,Aporte Fiscal Indirecto,0.0,0,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,INGRESO,5.3,2,Pagarés Universitarios de la Tesorería General de la República,0.0,0,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,INGRESO,5.4,2,Recuperación de Préstamos por Crédito Fiscal,200000.0,200000,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,INGRESO,6,1,Recuperación de Otros Préstamos,800000.0,800000,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,INGRESO,6.1,2,"Préstamos Inciso Tercero, Artículo 70, Ley N° 18.591",640000.0,640000,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,INGRESO,6.2,2,Otros Préstamos,160000.0,160000,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,INGRESO,7,1,Otros Ingresos - Leyes Especiales,1817000.0,1817000,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,INGRESO,8,1,Saldo Inicial de Caja,10616400.0,10616400,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,GASTO,1,1,Gastos en Personal,25443000.0,25443000,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,GASTO,1.1,2,Directivos,3091000.0,3091000,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,GASTO,1.2,2,Académicos,8637000.0,8637000,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,GASTO,1.3,2,No Académicos,7454000.0,7454000,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,GASTO,1.4,2,Honorarios,5500000.0,5500000,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,GASTO,1.5,2,Viáticos,146000.0,146000,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,GASTO,1.6,2,Horas Extraordinarias,62000.0,62000,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,GASTO,1.7,2,Jornales,0.0,0,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,GASTO,1.8,2,Aportes Patronales,553000.0,553000,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,GASTO,2,1,Compra de Bienes y Servicios,5751500.0,5751500,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,GASTO,2.1,2,Consumos Básicos,1063000.0,1063000,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,GASTO,2.2,2,Material de Enseñanza,719000.0,719000,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,GASTO,2.3,2,"Servicios de Impresión, Publicidad y Difusión",312000.0,312000,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,GASTO,2.4,2,Arriendos de Inmuebles y Otros Arriendos,130000.0,130000,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,GASTO,2.5,2,Gastos en Computación,448000.0,448000,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,GASTO,2.6,2,Otros Servicios,3079500.0,3079500,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,GASTO,3,1,Transferencias,8274000.0,8274000,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,GASTO,3.1,2,Corporaciones de Televisión,10000.0,10000,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,GASTO,3.2,2,Becas Estudiantiles,1445000.0,1445000,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,GASTO,3.3,2,Fondos Centrales de Investigación,1943000.0,1943000,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,GASTO,3.4,2,Fondos Centrales de Extensión,4000.0,4000,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,GASTO,3.5,2,Otras Transferencias,4872000.0,4872000,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,GASTO,3.5.1,3,Consejo de Rectores,8000.0,8000,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,GASTO,3.5.2,3,Centros de Alumnos,51000.0,51000,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,GASTO,3.5.3,3,Otros,4813000.0,4813000,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,GASTO,3.6,2,Cumplimiento Art. 113 Ley N° 18.768,0.0,0,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,GASTO,4,1,Inversión Real,3831000.0,3831000,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,GASTO,4.1,2,Maquinarias y Equipos,1471000.0,1471000,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,GASTO,4.2,2,Vehículos,120000.0,120000,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,GASTO,4.3,2,Terrenos y Edificios,0.0,0,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,GASTO,4.4,2,Proyectos de Inversión,2240000.0,2240000,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,GASTO,4.5,2,Operaciones de Leasing,0.0,0,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,GASTO,5,1,Inversión Financiera,2030000.0,2030000,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,GASTO,5.1,2,Préstamos Estudiantiles,2030000.0,2030000,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,GASTO,5.1.1,3,"Préstamos Inciso Tercero, Artículo 70, Ley N° 18.591",0.0,0,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,GASTO,5.1.2,3,Otros Préstamos,2030000.0,2030000,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,GASTO,5.2,2,Compra de Títulos y Valores,0.0,0,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,GASTO,6,1,Servicio de la Deuda,13295000.0,13295000,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,GASTO,6.1,2,Interna,10600000.0,10600000,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,GASTO,6.2,2,Externa,0.0,0,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,GASTO,6.3,2,Proveedores,2695000.0,2695000,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,GASTO,7,1,Compromisos Pendientes,6236000.0,6236000,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf
+UMAG,2026,GASTO,8,1,Saldo Final de Caja,9427500.0,9427500,M$,INICIAL,Decreto T/R N°59/2025 UMAG (Presupuesto 2026),Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf

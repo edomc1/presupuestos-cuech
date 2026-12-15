@@ -1,0 +1,71 @@
+﻿sigla,anio,tipo,codigo_item,nivel,concepto,monto_miles_pesos,monto_original,unidad_original,version_presupuesto,fuente,archivo_origen
+UV,2026,INGRESO,1,1,Ingresos de Operación,88581496.811,88581496811,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,INGRESO,1.1,2,Venta de Bienes y Servicios,4150000.0,4150000000,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,INGRESO,1.2,2,Renta de Inversiones,210000.0,210000000,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,INGRESO,1.3,2,Aranceles de Matrícula,84221496.811,84221496811,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,INGRESO,1.3.1,3,Derechos Básicos de Matrícula,2137258.0,2137258000,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,INGRESO,1.3.2,3,Aranceles por Pago Directo,76084238.811,76084238811,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,INGRESO,1.3.3,3,Aranceles de Postgrado,6000000.0,6000000000,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,INGRESO,2,1,Venta de Activos,105000.0,105000000,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,INGRESO,2.1,2,Activos Físicos,15000.0,15000000,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,INGRESO,2.2,2,Activos Financieros,90000.0,90000000,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,INGRESO,3,1,Transferencias,20734766.456,20734766456,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,INGRESO,3.1,2,Del Sector Privado,3095709.494,3095709494,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,INGRESO,3.2,2,De Organismos del Sector Público y Entidades Públicas,17639056.962,17639056962,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,INGRESO,4,1,Endeudamiento,10753000.0,10753000000,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,INGRESO,4.1,2,Interno,8500000.0,8500000000,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,INGRESO,4.2,2,Externo,0.0,0,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,INGRESO,4.3,2,Proveedores,2253000.0,2253000000,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,INGRESO,5,1,Financiamiento Fiscal,5570155.863,5570155863,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,INGRESO,5.1,2,Aporte Fiscal Directo,5570155.863,5570155863,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,INGRESO,5.2,2,Aporte Fiscal Indirecto,0.0,0,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,INGRESO,5.3,2,Pagarés Universitarios de la Tesorería General de la República,0.0,0,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,INGRESO,5.4,2,Recuperación de Préstamos por Crédito Fiscal,0.0,0,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,INGRESO,6,1,Recuperación de Otros Préstamos,50000.0,50000000,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,INGRESO,6.1,2,"Préstamos Inciso Tercero, Artículo 70, Ley N° 18.591",0.0,0,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,INGRESO,6.2,2,Otros Préstamos,50000.0,50000000,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,INGRESO,7,1,Otros Ingresos - Leyes Especiales,2123500.0,2123500000,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,INGRESO,8,1,Saldo Inicial de Caja,14705895.25,14705895250,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,GASTO,1,1,Gastos en Personal,83299824.924,83299824924,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,GASTO,1.1,2,Directivos,6174335.485,6174335485,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,GASTO,1.2,2,Académicos,34589394.595,34589394595,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,GASTO,1.3,2,No Académicos,26072484.218,26072484218,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,GASTO,1.4,2,Honorarios,10088103.0,10088103000,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,GASTO,1.5,2,Viáticos,504037.141,504037141,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,GASTO,1.6,2,Horas Extraordinarias,35000.0,35000000,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,GASTO,1.7,2,Jornales,0.0,0,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,GASTO,1.8,2,Aportes Patronales,5836470.485,5836470485,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,GASTO,2,1,Compra de Bienes y Servicios,22910413.545,22910413545,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,GASTO,2.1,2,Consumos Básicos,1811300.0,1811300000,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,GASTO,2.2,2,Material de Enseñanza,2729421.962,2729421962,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,GASTO,2.3,2,"Servicios de Impresión, Publicidad y Difusión",1100857.91,1100857910,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,GASTO,2.4,2,Arriendos de Inmuebles y Otros Arriendos,3602459.933,3602459933,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,GASTO,2.5,2,Gastos en Computación,4566373.74,4566373740,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,GASTO,2.6,2,Otros Servicios,9100000.0,9100000000,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,GASTO,3,1,Transferencias,5428281.769,5428281769,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,GASTO,3.1,2,Corporaciones de Televisión,0.0,0,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,GASTO,3.2,2,Becas Estudiantiles,1094303.169,1094303169,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,GASTO,3.3,2,Fondos Centrales de Investigación,0.0,0,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,GASTO,3.4,2,Fondos Centrales de Extensión,0.0,0,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,GASTO,3.5,2,Otras Transferencias,4333978.6,4333978600,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,GASTO,3.5.1,3,Consejo de Rectores,35000.0,35000000,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,GASTO,3.5.2,3,Centros de Alumnos,100000.0,100000000,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,GASTO,3.5.3,3,Otros,4198978.6,4198978600,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,GASTO,3.6,2,Cumplimiento Art. 113 Ley N° 18.768,0.0,0,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,GASTO,4,1,Inversión Real,7789759.834,7789759834,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,GASTO,4.1,2,Maquinarias y Equipos,3755851.506,3755851506,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,GASTO,4.2,2,Vehículos,80000.0,80000000,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,GASTO,4.3,2,Terrenos y Edificios,200000.0,200000000,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,GASTO,4.4,2,Proyectos de Inversión,0.0,0,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,GASTO,4.5,2,Operaciones de Leasing,3753908.328,3753908328,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,GASTO,5,1,Inversión Financiera,130000.0,130000000,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,GASTO,5.1,2,Préstamos Estudiantiles,0.0,0,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,GASTO,5.1.1,3,"Préstamos Inciso Tercero, Artículo 70, Ley N° 18.591",0.0,0,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,GASTO,5.1.2,3,Otros Préstamos,0.0,0,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,GASTO,5.2,2,Compra de Títulos y Valores,130000.0,130000000,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,GASTO,6,1,Servicio de la Deuda,14035164.753,14035164753,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,GASTO,6.1,2,Interna,5544343.293,5544343293,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,GASTO,6.2,2,Externa,0.0,0,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,GASTO,6.3,2,Proveedores,8490821.46,8490821460,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,GASTO,7,1,Compromisos Pendientes,140000.0,140000000,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf
+UV,2026,GASTO,8,1,Saldo Final de Caja,8890369.555,8890369555,$,MODIFICADO,Decreto N°47/2026 UV (1ª Modificación Presupuesto 2026),modifica-presupuesto-2026-1.pdf

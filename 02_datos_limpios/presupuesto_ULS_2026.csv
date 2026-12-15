@@ -1,0 +1,71 @@
+﻿sigla,anio,tipo,codigo_item,nivel,concepto,monto_miles_pesos,monto_original,unidad_original,version_presupuesto,fuente,archivo_origen
+ULS,2026,INGRESO,1,1,Ingresos de Operación,8812540.0,8812540,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,INGRESO,1.1,2,Venta de Bienes y Servicios,1838440.0,1838440,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,INGRESO,1.2,2,Renta de Inversiones,1000000.0,1000000,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,INGRESO,1.3,2,Aranceles de Matrícula,5974100.0,5974100,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,INGRESO,1.3.1,3,Derechos Básicos de Matrícula,478370.0,478370,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,INGRESO,1.3.2,3,Aranceles por Pago Directo,5363350.0,5363350,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,INGRESO,1.3.3,3,Aranceles de Postgrado,132380.0,132380,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,INGRESO,2,1,Venta de Activos,0.0,0,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,INGRESO,2.1,2,Activos Físicos,0.0,0,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,INGRESO,2.2,2,Activos Financieros,0.0,0,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,INGRESO,3,1,Transferencias,2600785.0,2600785,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,INGRESO,3.1,2,Del Sector Privado,363820.0,363820,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,INGRESO,3.2,2,De Organismos del Sector Público y Entidades Públicas,2236965.0,2236965,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,INGRESO,4,1,Endeudamiento,5500000.0,5500000,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,INGRESO,4.1,2,Interno,5500000.0,5500000,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,INGRESO,4.2,2,Externo,0.0,0,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,INGRESO,4.3,2,Proveedores,0.0,0,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,INGRESO,5,1,Financiamiento Fiscal,5911650.0,5911650,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,INGRESO,5.1,2,Aporte Fiscal Directo,5911650.0,5911650,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,INGRESO,5.2,2,Aporte Fiscal Indirecto,0.0,0,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,INGRESO,5.3,2,Pagarés Universitarios de la Tesorería General de la República,0.0,0,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,INGRESO,5.4,2,Recuperación de Préstamos por Crédito Fiscal,0.0,0,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,INGRESO,6,1,Recuperación de Otros Préstamos,2977180.0,2977180,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,INGRESO,6.1,2,"Préstamos Inciso Tercero, Artículo 70, Ley N° 18.591",2977180.0,2977180,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,INGRESO,6.2,2,Otros Préstamos,0.0,0,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,INGRESO,7,1,Otros Ingresos - Leyes Especiales,28875815.0,28875815,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,INGRESO,8,1,Saldo Inicial de Caja,25607031.0,25607031,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,1,1,Gastos en Personal,36107882.0,36107882,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,1.1,2,Directivos,1780990.0,1780990,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,1.2,2,Académicos,14626970.0,14626970,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,1.3,2,No Académicos,13942400.0,13942400,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,1.4,2,Honorarios,4132062.0,4132062,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,1.5,2,Viáticos,270000.0,270000,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,1.6,2,Horas Extraordinarias,50000.0,50000,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,1.7,2,Jornales,0.0,0,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,1.8,2,Aportes Patronales,1305460.0,1305460,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,2,1,Compra de Bienes y Servicios,20252591.0,20252591,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,2.1,2,Consumos Básicos,1655540.0,1655540,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,2.2,2,Material de Enseñanza,3565402.0,3565402,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,2.3,2,"Servicios de Impresión, Publicidad y Difusión",300000.0,300000,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,2.4,2,Arriendos de Inmuebles y Otros Arriendos,250000.0,250000,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,2.5,2,Gastos en Computación,650000.0,650000,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,2.6,2,Otros Servicios,13831649.0,13831649,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,3,1,Transferencias,2496260.0,2496260,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,3.1,2,Corporaciones de Televisión,0.0,0,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,3.2,2,Becas Estudiantiles,1259192.0,1259192,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,3.3,2,Fondos Centrales de Investigación,795600.0,795600,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,3.4,2,Fondos Centrales de Extensión,230910.0,230910,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,3.5,2,Otras Transferencias,210558.0,210558,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,3.5.1,3,Consejo de Rectores,9860.0,9860,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,3.5.2,3,Centros de Alumnos,25698.0,25698,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,3.5.3,3,Otros,175000.0,175000,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,3.6,2,Cumplimiento Art. 113 Ley N° 18.768,0.0,0,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,4,1,Inversión Real,19772725.0,19772725,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,4.1,2,Maquinarias y Equipos,0.0,0,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,4.2,2,Vehículos,0.0,0,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,4.3,2,Terrenos y Edificios,0.0,0,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,4.4,2,Proyectos de Inversión,19772725.0,19772725,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,4.5,2,Operaciones de Leasing,0.0,0,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,5,1,Inversión Financiera,0.0,0,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,5.1,2,Préstamos Estudiantiles,0.0,0,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,5.1.1,3,"Préstamos Inciso Tercero, Artículo 70, Ley N° 18.591",0.0,0,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,5.1.2,3,Otros Préstamos,0.0,0,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,5.2,2,Compra de Títulos y Valores,0.0,0,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,6,1,Servicio de la Deuda,1255543.0,1255543,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,6.1,2,Interna,1255543.0,1255543,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,6.2,2,Externa,0.0,0,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,6.3,2,Proveedores,0.0,0,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,7,1,Compromisos Pendientes,400000.0,400000,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,8,1,Saldo Final de Caja,0.0,0,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf

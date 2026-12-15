@@ -1,0 +1,15 @@
+# Entornos virtuales y cache de Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Archivos crudos pesados (97 MB de PDFs: resguardar en Google Drive)
+# Descomentar solo si se sube a GitHub / Streamlit Community Cloud
+01_datos_crudos/*.pdf
+01_datos_crudos/*.PDF
+
+# Sistema operativo
+.DS_Store
+Thumbs.db

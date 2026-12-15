@@ -1,0 +1,71 @@
+﻿sigla,anio,tipo,codigo_item,nivel,concepto,monto_miles_pesos,monto_original,unidad_original,version_presupuesto,fuente,archivo_origen
+UA,2026,INGRESO,1,1,Ingresos de Operación,31005200.0,31005200000,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,INGRESO,1.1,2,Venta de Bienes y Servicios,1130000.0,1130000000,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,INGRESO,1.2,2,Renta de Inversiones,200000.0,200000000,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,INGRESO,1.3,2,Aranceles de Matrícula,29675200.0,29675200000,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,INGRESO,1.3.1,3,Derechos Básicos de Matrícula,1100000.0,1100000000,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,INGRESO,1.3.2,3,Aranceles por Pago Directo,28472200.0,28472200000,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,INGRESO,1.3.3,3,Aranceles de Postgrado,103000.0,103000000,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,INGRESO,2,1,Venta de Activos,100000.0,100000000,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,INGRESO,2.1,2,Activos Físicos,100000.0,100000000,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,INGRESO,2.2,2,Activos Financieros,0.0,0,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,INGRESO,3,1,Transferencias,15736260.0,15736260000,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,INGRESO,3.1,2,Del Sector Privado,1160000.0,1160000000,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,INGRESO,3.2,2,De Organismos del Sector Público y Entidades Públicas,14576260.0,14576260000,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,INGRESO,4,1,Endeudamiento,0.0,0,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,INGRESO,4.1,2,Interno,0.0,0,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,INGRESO,4.2,2,Externo,0.0,0,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,INGRESO,4.3,2,Proveedores,0.0,0,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,INGRESO,5,1,Financiamiento Fiscal,9228278.0,9228278000,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,INGRESO,5.1,2,Aporte Fiscal Directo,5028278.0,5028278000,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,INGRESO,5.2,2,Aporte Fiscal Indirecto,0.0,0,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,INGRESO,5.3,2,Pagarés Universitarios de la Tesorería General de la República,0.0,0,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,INGRESO,5.4,2,Recuperación de Préstamos por Crédito Fiscal,4200000.0,4200000000,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,INGRESO,6,1,Recuperación de Otros Préstamos,0.0,0,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,INGRESO,6.1,2,"Préstamos Inciso Tercero, Artículo 70, Ley N° 18.591",0.0,0,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,INGRESO,6.2,2,Otros Préstamos,0.0,0,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,INGRESO,7,1,Otros Ingresos - Leyes Especiales,5880384.0,5880384000,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,INGRESO,8,1,Saldo Inicial de Caja,2449502.0,2449502000,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,GASTO,1,1,Gastos en Personal,41178914.0,41178914000,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,GASTO,1.1,2,Directivos,2760000.0,2760000000,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,GASTO,1.2,2,Académicos,19885000.0,19885000000,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,GASTO,1.3,2,No Académicos,12334000.0,12334000000,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,GASTO,1.4,2,Honorarios,4600000.0,4600000000,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,GASTO,1.5,2,Viáticos,100000.0,100000000,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,GASTO,1.6,2,Horas Extraordinarias,110000.0,110000000,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,GASTO,1.7,2,Jornales,0.0,0,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,GASTO,1.8,2,Aportes Patronales,1389914.0,1389914000,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,GASTO,2,1,Compra de Bienes y Servicios,12587939.0,12587939000,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,GASTO,2.1,2,Consumos Básicos,957000.0,957000000,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,GASTO,2.2,2,Material de Enseñanza,515000.0,515000000,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,GASTO,2.3,2,"Servicios de Impresión, Publicidad y Difusión",430000.0,430000000,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,GASTO,2.4,2,Arriendos de Inmuebles y Otros Arriendos,480000.0,480000000,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,GASTO,2.5,2,Gastos en Computación,248500.0,248500000,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,GASTO,2.6,2,Otros Servicios,9957439.0,9957439000,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,GASTO,3,1,Transferencias,1707000.0,1707000000,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,GASTO,3.1,2,Corporaciones de Televisión,0.0,0,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,GASTO,3.2,2,Becas Estudiantiles,511000.0,511000000,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,GASTO,3.3,2,Fondos Centrales de Investigación,26000.0,26000000,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,GASTO,3.4,2,Fondos Centrales de Extensión,0.0,0,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,GASTO,3.5,2,Otras Transferencias,1170000.0,1170000000,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,GASTO,3.5.1,3,Consejo de Rectores,0.0,0,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,GASTO,3.5.2,3,Centros de Alumnos,91000.0,91000000,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,GASTO,3.5.3,3,Otros,1079000.0,1079000000,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,GASTO,3.6,2,Cumplimiento Art. 113 Ley N° 18.768,0.0,0,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,GASTO,4,1,Inversión Real,940091.0,940091000,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,GASTO,4.1,2,Maquinarias y Equipos,706000.0,706000000,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,GASTO,4.2,2,Vehículos,25000.0,25000000,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,GASTO,4.3,2,Terrenos y Edificios,0.0,0,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,GASTO,4.4,2,Proyectos de Inversión,209091.0,209091000,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,GASTO,4.5,2,Operaciones de Leasing,0.0,0,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,GASTO,5,1,Inversión Financiera,0.0,0,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,GASTO,5.1,2,Préstamos Estudiantiles,0.0,0,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,GASTO,5.1.1,3,"Préstamos Inciso Tercero, Artículo 70, Ley N° 18.591",0.0,0,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,GASTO,5.1.2,3,Otros Préstamos,0.0,0,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,GASTO,5.2,2,Compra de Títulos y Valores,0.0,0,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,GASTO,6,1,Servicio de la Deuda,2966000.0,2966000000,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,GASTO,6.1,2,Interna,2966000.0,2966000000,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,GASTO,6.2,2,Externa,0.0,0,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,GASTO,6.3,2,Proveedores,0.0,0,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,GASTO,7,1,Compromisos Pendientes,4750000.0,4750000000,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf
+UA,2026,GASTO,8,1,Saldo Final de Caja,269680.0,269680000,$,INICIAL,Decreto N°03/2026 UA (Presupuesto 2026),DECRETO 3 UA (1).pdf

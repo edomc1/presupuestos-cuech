@@ -1,0 +1,71 @@
+﻿sigla,anio,tipo,codigo_item,nivel,concepto,monto_miles_pesos,monto_original,unidad_original,version_presupuesto,fuente,archivo_origen
+UTALCA,2025,INGRESO,1,1,Ingresos de Operación,57529446.0,57529446,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,INGRESO,1.1,2,Venta de Bienes y Servicios,5194825.0,5194825,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,INGRESO,1.2,2,Renta de Inversiones,1330163.0,1330163,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,INGRESO,1.3,2,Aranceles de Matrícula,51004458.0,51004458,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,INGRESO,1.3.1,3,Derechos Básicos de Matrícula,2171078.0,2171078,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,INGRESO,1.3.2,3,Aranceles por Pago Directo,48046636.0,48046636,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,INGRESO,1.3.3,3,Aranceles de Postgrado,786744.0,786744,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,INGRESO,2,1,Venta de Activos,2140.0,2140,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,INGRESO,2.1,2,Activos Físicos,2140.0,2140,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,INGRESO,2.2,2,Activos Financieros,0.0,0,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,INGRESO,3,1,Transferencias,18651641.0,18651641,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,INGRESO,3.1,2,Del Sector Privado,0.0,0,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,INGRESO,3.2,2,De Organismos del Sector Público y Entidades Públicas,18651641.0,18651641,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,INGRESO,4,1,Endeudamiento,0.0,0,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,INGRESO,4.1,2,Interno,0.0,0,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,INGRESO,4.2,2,Externo,0.0,0,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,INGRESO,4.3,2,Proveedores,0.0,0,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,INGRESO,5,1,Financiamiento Fiscal,20238339.0,20238339,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,INGRESO,5.1,2,Aporte Fiscal Directo,20238339.0,20238339,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,INGRESO,5.2,2,Aporte Fiscal Indirecto,0.0,0,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,INGRESO,5.3,2,Pagarés Universitarios de la Tesorería General de la República,0.0,0,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,INGRESO,5.4,2,Recuperación de Préstamos por Crédito Fiscal,0.0,0,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,INGRESO,6,1,Recuperación de Otros Préstamos,64756.0,64756,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,INGRESO,6.1,2,"Préstamos Inciso Tercero, Artículo 70, Ley N° 18.591",0.0,0,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,INGRESO,6.2,2,Otros Préstamos,64756.0,64756,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,INGRESO,7,1,Otros Ingresos - Leyes Especiales,7856542.0,7856542,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,INGRESO,8,1,Saldo Inicial de Caja,51102672.0,51102672,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,1,1,Gastos en Personal,65805920.0,65805920,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,1.1,2,Directivos,611625.0,611625,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,1.2,2,Académicos,37465145.0,37465145,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,1.3,2,No Académicos,17802507.0,17802507,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,1.4,2,Honorarios,8123174.0,8123174,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,1.5,2,Viáticos,580093.0,580093,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,1.6,2,Horas Extraordinarias,0.0,0,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,1.7,2,Jornales,0.0,0,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,1.8,2,Aportes Patronales,1223376.0,1223376,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,2,1,Compra de Bienes y Servicios,19921827.0,19921827,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,2.1,2,Consumos Básicos,4857742.0,4857742,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,2.2,2,Material de Enseñanza,1715001.0,1715001,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,2.3,2,"Servicios de Impresión, Publicidad y Difusión",1030665.0,1030665,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,2.4,2,Arriendos de Inmuebles y Otros Arriendos,669442.0,669442,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,2.5,2,Gastos en Computación,874868.0,874868,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,2.6,2,Otros Servicios,10774109.0,10774109,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,3,1,Transferencias,3661152.0,3661152,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,3.1,2,Corporaciones de Televisión,0.0,0,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,3.2,2,Becas Estudiantiles,1846141.0,1846141,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,3.3,2,Fondos Centrales de Investigación,0.0,0,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,3.4,2,Fondos Centrales de Extensión,0.0,0,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,3.5,2,Otras Transferencias,1815011.0,1815011,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,3.5.1,3,Consejo de Rectores,66922.0,66922,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,3.5.2,3,Centros de Alumnos,150211.0,150211,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,3.5.3,3,Otros,1597878.0,1597878,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,3.6,2,Cumplimiento Art. 113 Ley N° 18.768,0.0,0,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,4,1,Inversión Real,6898142.0,6898142,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,4.1,2,Maquinarias y Equipos,5646822.0,5646822,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,4.2,2,Vehículos,21622.0,21622,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,4.3,2,Terrenos y Edificios,1229698.0,1229698,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,4.4,2,Proyectos de Inversión,0.0,0,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,4.5,2,Operaciones de Leasing,0.0,0,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,5,1,Inversión Financiera,31859257.0,31859257,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,5.1,2,Préstamos Estudiantiles,359257.0,359257,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,5.1.1,3,"Préstamos Inciso Tercero, Artículo 70, Ley N° 18.591",359257.0,359257,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,5.1.2,3,Otros Préstamos,0.0,0,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,5.2,2,Compra de Títulos y Valores,31500000.0,31500000,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,6,1,Servicio de la Deuda,2077385.0,2077385,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,6.1,2,Interna,2077385.0,2077385,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,6.2,2,Externa,0.0,0,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,6.3,2,Proveedores,0.0,0,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,7,1,Compromisos Pendientes,3219579.0,3219579,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,8,1,Saldo Final de Caja,22002274.0,22002274,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf

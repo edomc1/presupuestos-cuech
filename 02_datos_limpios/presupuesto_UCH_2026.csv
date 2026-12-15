@@ -1,0 +1,69 @@
+﻿sigla,anio,tipo,codigo_item,nivel,concepto,monto_miles_pesos,monto_original,unidad_original,version_presupuesto,fuente,archivo_origen
+UCH,2026,INGRESO,1,1,Ingresos de Operación,583492940.0,583492940,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,INGRESO,1.1,2,Venta de Bienes y Servicios,300019583.0,300019583,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,INGRESO,1.2,2,Renta de Inversiones,6480437.0,6480437,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,INGRESO,1.3,2,Aranceles de Matrícula,276992920.0,276992920,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,INGRESO,1.3.1,3,Derechos Básicos de Matrícula,10560657.0,10560657,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,INGRESO,1.3.2,3,Aranceles por Pago Directo,214856842.0,214856842,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,INGRESO,1.3.3,3,Aranceles de Postgrado,51575421.0,51575421,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,INGRESO,2,1,Venta de Activos,5532655.0,5532655,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,INGRESO,2.1,2,Activos Físicos,5532655.0,5532655,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,INGRESO,2.2,2,Activos Financieros,0.0,0,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,INGRESO,3,1,Transferencias,75615238.0,75615238,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,INGRESO,3.1,2,Del Sector Privado,1452545.0,1452545,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,INGRESO,3.2,2,De Organismos del Sector Público y Entidades Públicas,74162693.0,74162693,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,INGRESO,4,1,Endeudamiento,54000000.0,54000000,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,INGRESO,4.1,2,Interno,54000000.0,54000000,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,INGRESO,4.2,2,Externo,0.0,0,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,INGRESO,4.3,2,Proveedores,0.0,0,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,INGRESO,5,1,Financiamiento Fiscal,43616952.0,43616952,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,INGRESO,5.1,2,Aporte Fiscal Directo,43616952.0,43616952,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,INGRESO,5.2,2,Aporte Fiscal Indirecto,0.0,0,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,INGRESO,5.4,2,Recuperación de Préstamos por Crédito Fiscal,0.0,0,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,INGRESO,6,1,Recuperación de Otros Préstamos,7880607.0,7880607,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,INGRESO,6.1,2,"Préstamos Inciso Tercero, Artículo 70, Ley N° 18.591",7880607.0,7880607,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,INGRESO,6.2,2,Otros Préstamos,0.0,0,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,INGRESO,7,1,Otros Ingresos - Leyes Especiales,20553224.0,20553224,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,INGRESO,8,1,Saldo Inicial de Caja,177358948.0,177358948,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,1,1,Gastos en Personal,490614812.0,490614812,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,1.1,2,Directivos,16477076.0,16477076,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,1.2,2,Académicos,159191155.0,159191155,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,1.3,2,No Académicos,244321541.0,244321541,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,1.4,2,Honorarios,45638008.0,45638008,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,1.5,2,Viáticos,1854701.0,1854701,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,1.6,2,Horas Extraordinarias,7192979.0,7192979,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,1.7,2,Jornales,0.0,0,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,1.8,2,Aportes Patronales,15939352.0,15939352,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,2,1,Compra de Bienes y Servicios,180104143.0,180104143,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,2.1,2,Consumos Básicos,16476399.0,16476399,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,2.2,2,Material de Enseñanza,2351066.0,2351066,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,2.3,2,"Servicios de Impresión, Publicidad y Difusión",5862191.0,5862191,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,2.4,2,Arriendos de Inmuebles y Otros Arriendos,6208611.0,6208611,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,2.5,2,Gastos en Computación,8267883.0,8267883,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,2.6,2,Otros Servicios,140937993.0,140937993,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,3,1,Transferencias,32907595.0,32907595,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,3.1,2,Corporaciones de Televisión,0.0,0,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,3.2,2,Becas Estudiantiles,32355401.0,32355401,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,3.3,2,Fondos Centrales de Investigación,0.0,0,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,3.4,2,Fondos Centrales de Extensión,0.0,0,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,3.5,2,Otras Transferencias,552194.0,552194,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,3.5.1,3,Consejo de Rectores,51321.0,51321,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,3.5.2,3,Centros de Alumnos,0.0,0,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,3.5.3,3,Otros,500873.0,500873,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,4,1,Inversión Real,50759630.0,50759630,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,4.1,2,Maquinarias y Equipos,20164722.0,20164722,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,4.2,2,Vehículos,113300.0,113300,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,4.3,2,Terrenos y Edificios,4682437.0,4682437,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,4.4,2,Proyectos de Inversión,25750758.0,25750758,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,4.5,2,Operaciones de Leasing,48413.0,48413,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,5,1,Inversión Financiera,7880607.0,7880607,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,5.1,2,Préstamos Estudiantiles,7880607.0,7880607,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,5.1.1,3,"Préstamos Inciso Tercero, Artículo 70, Ley N° 18.591",7880607.0,7880607,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,5.1.2,3,Otros Préstamos,0.0,0,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,5.2,2,Compra de Títulos y Valores,0.0,0,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,6,1,Servicio de la Deuda,8714581.0,8714581,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,6.1,2,Interna,8714581.0,8714581,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,6.2,2,Externa,0.0,0,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,6.3,2,Proveedores,0.0,0,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,7,1,Compromisos Pendientes,13021484.0,13021484,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,8,1,Saldo Final de Caja,184047712.0,184047712,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf

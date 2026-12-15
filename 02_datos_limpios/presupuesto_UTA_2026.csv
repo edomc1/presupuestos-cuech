@@ -1,0 +1,71 @@
+﻿sigla,anio,tipo,codigo_item,nivel,concepto,monto_miles_pesos,monto_original,unidad_original,version_presupuesto,fuente,archivo_origen
+UTA,2026,INGRESO,1,1,Ingresos de Operación,13623599.0,13623599000,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,INGRESO,1.1,2,Venta de Bienes y Servicios,738514.0,738514000,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,INGRESO,1.2,2,Renta de Inversiones,4653589.0,4653589000,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,INGRESO,1.3,2,Aranceles de Matrícula,8231496.0,8231496000,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,INGRESO,1.3.1,3,Derechos Básicos de Matrícula,33000.0,33000000,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,INGRESO,1.3.2,3,Aranceles por Pago Directo,7798496.0,7798496000,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,INGRESO,1.3.3,3,Aranceles de Postgrado,400000.0,400000000,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,INGRESO,2,1,Venta de Activos,26274.0,26274000,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,INGRESO,2.1,2,Activos Físicos,26274.0,26274000,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,INGRESO,2.2,2,Activos Financieros,0.0,0,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,INGRESO,3,1,Transferencias,49215204.0,49215204000,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,INGRESO,3.1,2,Del Sector Privado,2301915.0,2301915000,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,INGRESO,3.2,2,De Organismos del Sector Público y Entidades Públicas,46913289.0,46913289000,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,INGRESO,4,1,Endeudamiento,2400000.0,2400000000,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,INGRESO,4.1,2,Interno,0.0,0,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,INGRESO,4.2,2,Externo,0.0,0,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,INGRESO,4.3,2,Proveedores,2400000.0,2400000000,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,INGRESO,5,1,Financiamiento Fiscal,19984625.0,19984625000,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,INGRESO,5.1,2,Aporte Fiscal Directo,16579532.0,16579532000,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,INGRESO,5.2,2,Aporte Fiscal Indirecto,0.0,0,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,INGRESO,5.3,2,Pagarés Universitarios de la Tesorería General de la República,0.0,0,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,INGRESO,5.4,2,Recuperación de Préstamos por Crédito Fiscal,3405093.0,3405093000,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,INGRESO,6,1,Recuperación de Otros Préstamos,0.0,0,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,INGRESO,6.1,2,"Préstamos Inciso Tercero, Artículo 70, Ley N° 18.591",0.0,0,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,INGRESO,6.2,2,Otros Préstamos,0.0,0,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,INGRESO,7,1,Otros Ingresos - Leyes Especiales,2470227.0,2470227000,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,INGRESO,8,1,Saldo Inicial de Caja,72733979.0,72733979000,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,GASTO,1,1,Gastos en Personal,49778417.0,49778417000,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,GASTO,1.1,2,Directivos,3559700.0,3559700000,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,GASTO,1.2,2,Académicos,20282262.0,20282262000,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,GASTO,1.3,2,No Académicos,16703898.0,16703898000,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,GASTO,1.4,2,Honorarios,7066129.0,7066129000,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,GASTO,1.5,2,Viáticos,165768.0,165768000,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,GASTO,1.6,2,Horas Extraordinarias,435589.0,435589000,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,GASTO,1.7,2,Jornales,0.0,0,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,GASTO,1.8,2,Aportes Patronales,1565071.0,1565071000,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,GASTO,2,1,Compra de Bienes y Servicios,10431198.0,10431198000,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,GASTO,2.1,2,Consumos Básicos,1008370.0,1008370000,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,GASTO,2.2,2,Material de Enseñanza,1118585.0,1118585000,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,GASTO,2.3,2,"Servicios de Impresión, Publicidad y Difusión",1405998.0,1405998000,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,GASTO,2.4,2,Arriendos de Inmuebles y Otros Arriendos,669400.0,669400000,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,GASTO,2.5,2,Gastos en Computación,205190.0,205190000,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,GASTO,2.6,2,Otros Servicios,6023655.0,6023655000,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,GASTO,3,1,Transferencias,26506086.0,26506086000,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,GASTO,3.1,2,Corporaciones de Televisión,0.0,0,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,GASTO,3.2,2,Becas Estudiantiles,5982960.0,5982960000,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,GASTO,3.3,2,Fondos Centrales de Investigación,2817106.0,2817106000,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,GASTO,3.4,2,Fondos Centrales de Extensión,201426.0,201426000,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,GASTO,3.5,2,Otras Transferencias,17504594.0,17504594000,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,GASTO,3.5.1,3,Consejo de Rectores,43497.0,43497000,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,GASTO,3.5.2,3,Centros de Alumnos,95552.0,95552000,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,GASTO,3.5.3,3,Otros,17365545.0,17365545000,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,GASTO,3.6,2,Cumplimiento Art. 113 Ley N° 18.768,0.0,0,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,GASTO,4,1,Inversión Real,24715409.0,24715409000,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,GASTO,4.1,2,Maquinarias y Equipos,7923719.0,7923719000,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,GASTO,4.2,2,Vehículos,540000.0,540000000,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,GASTO,4.3,2,Terrenos y Edificios,11771676.0,11771676000,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,GASTO,4.4,2,Proyectos de Inversión,4480014.0,4480014000,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,GASTO,4.5,2,Operaciones de Leasing,0.0,0,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,GASTO,5,1,Inversión Financiera,1312287.0,1312287000,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,GASTO,5.1,2,Préstamos Estudiantiles,1312287.0,1312287000,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,GASTO,5.1.1,3,"Préstamos Inciso Tercero, Artículo 70, Ley N° 18.591",1312287.0,1312287000,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,GASTO,5.1.2,3,Otros Préstamos,0.0,0,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,GASTO,5.2,2,Compra de Títulos y Valores,0.0,0,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,GASTO,6,1,Servicio de la Deuda,4787786.0,4787786000,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,GASTO,6.1,2,Interna,0.0,0,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,GASTO,6.2,2,Externa,0.0,0,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,GASTO,6.3,2,Proveedores,4787786.0,4787786000,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,GASTO,7,1,Compromisos Pendientes,57680.0,57680000,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf
+UTA,2026,GASTO,8,1,Saldo Final de Caja,42865045.0,42865045000,$,INICIAL,Decreto N°34/2025 UTA (Presupuesto 2026),presupuesto2026.pdf

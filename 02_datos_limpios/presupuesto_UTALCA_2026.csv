@@ -1,0 +1,70 @@
+﻿sigla,anio,tipo,codigo_item,nivel,concepto,monto_miles_pesos,monto_original,unidad_original,version_presupuesto,fuente,archivo_origen
+UTALCA,2026,INGRESO,1,1,Ingresos de Operación,64594694.0,64594694,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,INGRESO,1.1,2,Venta de Bienes y Servicios,4908046.0,4908046,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,INGRESO,1.2,2,Renta de Inversiones,1698740.0,1698740,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,INGRESO,1.3,2,Aranceles de Matrícula,57987908.0,57987908,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,INGRESO,1.3.1,3,Derechos Básicos de Matrícula,1325448.0,1325448,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,INGRESO,1.3.2,3,Aranceles por Pago Directo,55761559.0,55761559,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,INGRESO,1.3.3,3,Aranceles de Postgrado,900901.0,900901,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,INGRESO,2,1,Venta de Activos,25000.0,25000,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,INGRESO,2.1,2,Activos Físicos,25000.0,25000,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,INGRESO,2.2,2,Activos Financieros,0.0,0,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,INGRESO,3,1,Transferencias,17419022.0,17419022,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,INGRESO,3.1,2,Del Sector Privado,0.0,0,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,INGRESO,3.2,2,De Organismos del Sector Público y Entidades Públicas,17419022.0,17419022,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,INGRESO,4,1,Endeudamiento,0.0,0,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,INGRESO,4.1,2,Interno,0.0,0,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,INGRESO,4.2,2,Externo,0.0,0,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,INGRESO,4.3,2,Proveedores,0.0,0,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,INGRESO,5,1,Financiamiento Fiscal,20909104.0,20909104,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,INGRESO,5.1,2,Aporte Fiscal Directo,20909104.0,20909104,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,INGRESO,5.2,2,Aporte Fiscal Indirecto,0.0,0,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,INGRESO,5.3,2,Pagarés Universitarios de la Tesorería General de la República,0.0,0,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,INGRESO,5.4,2,Recuperación de Préstamos por Crédito Fiscal,0.0,0,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,INGRESO,6,1,Recuperación de Otros Préstamos,50000.0,50000,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,INGRESO,6.2,2,Otros Préstamos,50000.0,50000,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,INGRESO,7,1,Otros Ingresos - Leyes Especiales,7288376.0,7288376,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,INGRESO,8,1,Saldo Inicial de Caja,50216748.0,50216748,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,1,1,Gastos en Personal,71226960.0,71226960,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,1.1,2,Directivos,623268.0,623268,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,1.2,2,Académicos,40669840.0,40669840,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,1.3,2,No Académicos,19429685.0,19429685,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,1.4,2,Honorarios,8384335.0,8384335,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,1.5,2,Viáticos,578791.0,578791,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,1.6,2,Horas Extraordinarias,0.0,0,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,1.7,2,Jornales,0.0,0,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,1.8,2,Aportes Patronales,1541041.0,1541041,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,2,1,Compra de Bienes y Servicios,20628890.0,20628890,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,2.1,2,Consumos Básicos,2757013.0,2757013,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,2.2,2,Material de Enseñanza,1542361.0,1542361,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,2.3,2,"Servicios de Impresión, Publicidad y Difusión",995539.0,995539,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,2.4,2,Arriendos de Inmuebles y Otros Arriendos,572152.0,572152,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,2.5,2,Gastos en Computación,860377.0,860377,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,2.6,2,Otros Servicios,13901448.0,13901448,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,3,1,Transferencias,2914548.0,2914548,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,3.1,2,Corporaciones de Televisión,0.0,0,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,3.2,2,Becas Estudiantiles,1577243.0,1577243,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,3.3,2,Fondos Centrales de Investigación,0.0,0,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,3.4,2,Fondos Centrales de Extensión,0.0,0,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,3.5,2,Otras Transferencias,1337305.0,1337305,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,3.5.1,3,Consejo de Rectores,68929.0,68929,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,3.5.2,3,Centros de Alumnos,87539.0,87539,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,3.5.3,3,Otros,1180837.0,1180837,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,3.6,2,Cumplimiento Art. 113 Ley N° 18.768,0.0,0,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,4,1,Inversión Real,14751850.0,14751850,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,4.1,2,Maquinarias y Equipos,5996146.0,5996146,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,4.2,2,Vehículos,0.0,0,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,4.3,2,Terrenos y Edificios,8755704.0,8755704,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,4.4,2,Proyectos de Inversión,0.0,0,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,4.5,2,Operaciones de Leasing,0.0,0,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,5,1,Inversión Financiera,26350000.0,26350000,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,5.1,2,Préstamos Estudiantiles,350000.0,350000,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,5.1.1,3,"Préstamos Inciso Tercero, Artículo 70, Ley N° 18.591",350000.0,350000,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,5.1.2,3,Otros Préstamos,0.0,0,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,5.2,2,Compra de Títulos y Valores,26000000.0,26000000,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,6,1,Servicio de la Deuda,1950000.0,1950000,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,6.1,2,Interna,1950000.0,1950000,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,6.2,2,Externa,0.0,0,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,6.3,2,Proveedores,0.0,0,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,7,1,Compromisos Pendientes,4757176.0,4757176,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,8,1,Saldo Final de Caja,17923520.0,17923520,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf

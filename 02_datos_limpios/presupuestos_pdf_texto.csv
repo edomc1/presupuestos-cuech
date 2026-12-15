@@ -1,0 +1,870 @@
+﻿sigla,anio,tipo,codigo_item,nivel,concepto,monto_miles_pesos,monto_original,unidad_original,version_presupuesto,fuente,archivo_origen
+ULS,2025,INGRESO,1,1,Ingresos de Operación,8581263.0,8581263,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,INGRESO,1.1,2,Venta de Bienes y Servicios,1715462.0,1715462,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,INGRESO,1.2,2,Renta de Inversiones,1000000.0,1000000,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,INGRESO,1.3,2,Aranceles de Matrícula,5865801.0,5865801,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,INGRESO,1.3.1,3,Derechos Básicos de Matrícula,529717.0,529717,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,INGRESO,1.3.2,3,Aranceles por Pago Directo,5085959.0,5085959,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,INGRESO,1.3.3,3,Aranceles de Postgrado,250125.0,250125,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,INGRESO,2,1,Venta de Activos,0.0,0,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,INGRESO,2.1,2,Activos Físicos,0.0,0,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,INGRESO,2.2,2,Activos Financieros,0.0,0,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,INGRESO,3,1,Transferencias,1600000.0,1600000,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,INGRESO,3.1,2,Del Sector Privado,640000.0,640000,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,INGRESO,3.2,2,De Organismos del Sector Público y Entidades Públicas,960000.0,960000,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,INGRESO,4,1,Endeudamiento,0.0,0,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,INGRESO,4.1,2,Interno,0.0,0,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,INGRESO,4.2,2,Externo,0.0,0,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,INGRESO,4.3,2,Proveedores,0.0,0,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,INGRESO,5,1,Financiamiento Fiscal,8324526.0,8324526,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,INGRESO,5.1,2,Aporte Fiscal Directo,5712026.0,5712026,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,INGRESO,5.2,2,Aporte Fiscal Indirecto,0.0,0,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,INGRESO,5.4,2,Recuperación de Préstamos por Crédito Fiscal,2612500.0,2612500,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,INGRESO,6,1,Recuperación de Otros Préstamos,0.0,0,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,INGRESO,6.1,2,"Préstamos Inciso Tercero, Artículo 70, Ley N° 18.591",0.0,0,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,INGRESO,6.2,2,Otros Préstamos,0.0,0,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,INGRESO,7,1,Otros Ingresos - Leyes Especiales,26965612.0,26965612,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,INGRESO,8,1,Saldo Inicial de Caja,26964004.0,26964004,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,GASTO,1,1,Gastos en Personal,37975182.0,37975182,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,GASTO,1.1,2,Directivos,1622832.0,1622832,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,GASTO,1.2,2,Académicos,15646600.0,15646600,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,GASTO,1.3,2,No Académicos,14772837.0,14772837,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,GASTO,1.4,2,Honorarios,4334411.0,4334411,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,GASTO,1.5,2,Viáticos,270000.0,270000,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,GASTO,1.6,2,Horas Extraordinarias,50000.0,50000,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,GASTO,1.7,2,Jornales,0.0,0,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,GASTO,1.8,2,Aportes Patronales,1278502.0,1278502,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,GASTO,2,1,Compra de Bienes y Servicios,15083862.0,15083862,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,GASTO,2.1,2,Consumos Básicos,1596460.0,1596460,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,GASTO,2.2,2,Material de Enseñanza,2571875.0,2571875,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,GASTO,2.3,2,"Servicios de Impresión, Publicidad y Difusión",178500.0,178500,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,GASTO,2.4,2,Arriendos de Inmuebles y Otros Arriendos,308987.0,308987,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,GASTO,2.5,2,Gastos en Computación,566500.0,566500,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,GASTO,2.6,2,Otros Servicios,9861540.0,9861540,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,GASTO,3,1,Transferencias,2414333.0,2414333,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,GASTO,3.1,2,Corporaciones de Televisión,0.0,0,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,GASTO,3.2,2,Becas Estudiantiles,1214269.0,1214269,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,GASTO,3.3,2,Fondos Centrales de Investigación,767203.0,767203,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,GASTO,3.4,2,Fondos Centrales de Extensión,229810.0,229810,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,GASTO,3.5,2,Otras Transferencias,203051.0,203051,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,GASTO,3.5.1,3,Consejo de Rectores,9510.0,9510,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,GASTO,3.5.2,3,Centros de Alumnos,24781.0,24781,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,GASTO,3.5.3,3,Otros,168760.0,168760,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,GASTO,4,1,Inversión Real,16164337.0,16164337,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,GASTO,4.1,2,Maquinarias y Equipos,0.0,0,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,GASTO,4.2,2,Vehículos,0.0,0,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,GASTO,4.3,2,Terrenos y Edificios,0.0,0,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,GASTO,4.4,2,Proyectos de Inversión,16164337.0,16164337,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,GASTO,4.5,2,Operaciones de Leasing,0.0,0,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,GASTO,5,1,Inversión Financiera,0.0,0,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,GASTO,6,1,Servicio de la Deuda,499543.0,499543,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,GASTO,6.1,2,Interna,499543.0,499543,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,GASTO,6.2,2,Externa,0.0,0,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,GASTO,6.3,2,Proveedores,0.0,0,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,GASTO,7,1,Compromisos Pendientes,298148.0,298148,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2025,GASTO,8,1,Saldo Final de Caja,0.0,0,M$,INICIAL,Decreto N°17/2024 ULS (Presupuesto 2025),decreto_17_2024.pdf
+ULS,2026,INGRESO,1,1,Ingresos de Operación,8812540.0,8812540,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,INGRESO,1.1,2,Venta de Bienes y Servicios,1838440.0,1838440,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,INGRESO,1.2,2,Renta de Inversiones,1000000.0,1000000,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,INGRESO,1.3,2,Aranceles de Matrícula,5974100.0,5974100,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,INGRESO,1.3.1,3,Derechos Básicos de Matrícula,478370.0,478370,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,INGRESO,1.3.2,3,Aranceles por Pago Directo,5363350.0,5363350,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,INGRESO,1.3.3,3,Aranceles de Postgrado,132380.0,132380,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,INGRESO,2,1,Venta de Activos,0.0,0,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,INGRESO,2.1,2,Activos Físicos,0.0,0,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,INGRESO,2.2,2,Activos Financieros,0.0,0,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,INGRESO,3,1,Transferencias,2600785.0,2600785,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,INGRESO,3.1,2,Del Sector Privado,363820.0,363820,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,INGRESO,3.2,2,De Organismos del Sector Público y Entidades Públicas,2236965.0,2236965,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,INGRESO,4,1,Endeudamiento,5500000.0,5500000,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,INGRESO,4.1,2,Interno,5500000.0,5500000,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,INGRESO,4.2,2,Externo,0.0,0,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,INGRESO,4.3,2,Proveedores,0.0,0,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,INGRESO,5,1,Financiamiento Fiscal,5911650.0,5911650,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,INGRESO,5.1,2,Aporte Fiscal Directo,5911650.0,5911650,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,INGRESO,5.2,2,Aporte Fiscal Indirecto,0.0,0,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,INGRESO,5.3,2,Pagarés Universitarios de la Tesorería General de la República,0.0,0,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,INGRESO,5.4,2,Recuperación de Préstamos por Crédito Fiscal,0.0,0,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,INGRESO,6,1,Recuperación de Otros Préstamos,2977180.0,2977180,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,INGRESO,6.1,2,"Préstamos Inciso Tercero, Artículo 70, Ley N° 18.591",2977180.0,2977180,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,INGRESO,6.2,2,Otros Préstamos,0.0,0,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,INGRESO,7,1,Otros Ingresos - Leyes Especiales,28875815.0,28875815,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,INGRESO,8,1,Saldo Inicial de Caja,25607031.0,25607031,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,1,1,Gastos en Personal,36107882.0,36107882,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,1.1,2,Directivos,1780990.0,1780990,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,1.2,2,Académicos,14626970.0,14626970,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,1.3,2,No Académicos,13942400.0,13942400,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,1.4,2,Honorarios,4132062.0,4132062,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,1.5,2,Viáticos,270000.0,270000,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,1.6,2,Horas Extraordinarias,50000.0,50000,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,1.7,2,Jornales,0.0,0,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,1.8,2,Aportes Patronales,1305460.0,1305460,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,2,1,Compra de Bienes y Servicios,20252591.0,20252591,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,2.1,2,Consumos Básicos,1655540.0,1655540,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,2.2,2,Material de Enseñanza,3565402.0,3565402,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,2.3,2,"Servicios de Impresión, Publicidad y Difusión",300000.0,300000,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,2.4,2,Arriendos de Inmuebles y Otros Arriendos,250000.0,250000,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,2.5,2,Gastos en Computación,650000.0,650000,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,2.6,2,Otros Servicios,13831649.0,13831649,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,3,1,Transferencias,2496260.0,2496260,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,3.1,2,Corporaciones de Televisión,0.0,0,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,3.2,2,Becas Estudiantiles,1259192.0,1259192,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,3.3,2,Fondos Centrales de Investigación,795600.0,795600,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,3.4,2,Fondos Centrales de Extensión,230910.0,230910,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,3.5,2,Otras Transferencias,210558.0,210558,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,3.5.1,3,Consejo de Rectores,9860.0,9860,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,3.5.2,3,Centros de Alumnos,25698.0,25698,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,3.5.3,3,Otros,175000.0,175000,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,3.6,2,Cumplimiento Art. 113 Ley N° 18.768,0.0,0,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,4,1,Inversión Real,19772725.0,19772725,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,4.1,2,Maquinarias y Equipos,0.0,0,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,4.2,2,Vehículos,0.0,0,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,4.3,2,Terrenos y Edificios,0.0,0,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,4.4,2,Proyectos de Inversión,19772725.0,19772725,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,4.5,2,Operaciones de Leasing,0.0,0,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,5,1,Inversión Financiera,0.0,0,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,5.1,2,Préstamos Estudiantiles,0.0,0,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,5.1.1,3,"Préstamos Inciso Tercero, Artículo 70, Ley N° 18.591",0.0,0,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,5.1.2,3,Otros Préstamos,0.0,0,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,5.2,2,Compra de Títulos y Valores,0.0,0,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,6,1,Servicio de la Deuda,1255543.0,1255543,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,6.1,2,Interna,1255543.0,1255543,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,6.2,2,Externa,0.0,0,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,6.3,2,Proveedores,0.0,0,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,7,1,Compromisos Pendientes,400000.0,400000,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+ULS,2026,GASTO,8,1,Saldo Final de Caja,0.0,0,M$,INICIAL,Decreto N°007/2025 ULS (Presupuesto 2026),decreto_7_2025.pdf
+UCH,2025,INGRESO,1,1,Ingresos de Operación,545173276.0,545173276,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,INGRESO,1.1,2,Venta de Bienes y Servicios,279896374.0,279896374,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,INGRESO,1.2,2,Renta de Inversiones,6828825.0,6828825,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,INGRESO,1.3,2,Aranceles de Matrícula,258448077.0,258448077,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,INGRESO,1.3.1,3,Derechos Básicos de Matrícula,8866578.0,8866578,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,INGRESO,1.3.2,3,Aranceles por Pago Directo,204606418.0,204606418,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,INGRESO,1.3.3,3,Aranceles de Postgrado,44975081.0,44975081,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,INGRESO,2,1,Venta de Activos,2159147.0,2159147,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,INGRESO,2.1,2,Activos Físicos,2159147.0,2159147,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,INGRESO,2.2,2,Activos Financieros,0.0,0,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,INGRESO,3,1,Transferencias,84700119.0,84700119,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,INGRESO,3.1,2,Del Sector Privado,1251828.0,1251828,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,INGRESO,3.2,2,De Organismos del Sector Público y Entidades Públicas,83448291.0,83448291,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,INGRESO,4,1,Endeudamiento,54000000.0,54000000,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,INGRESO,4.1,2,Interno,54000000.0,54000000,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,INGRESO,4.2,2,Externo,0.0,0,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,INGRESO,4.3,2,Proveedores,0.0,0,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,INGRESO,5,1,Financiamiento Fiscal,43617280.0,43617280,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,INGRESO,5.1,2,Aporte Fiscal Directo,43617280.0,43617280,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,INGRESO,5.2,2,Aporte Fiscal Indirecto,0.0,0,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,INGRESO,5.4,2,Recuperación de Préstamos por Crédito Fiscal,0.0,0,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,INGRESO,6,1,Recuperación de Otros Préstamos,6349818.0,6349818,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,INGRESO,6.1,2,"Préstamos Inciso Tercero, Artículo 70, Ley N° 18.591",6349818.0,6349818,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,INGRESO,6.2,2,Otros Préstamos,0.0,0,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,INGRESO,7,1,Otros Ingresos - Leyes Especiales,13168067.0,13168067,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,INGRESO,8,1,Saldo Inicial de Caja,204693003.0,204693003,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,GASTO,1,1,Gastos en Personal,461047491.0,461047491,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,GASTO,1.1,2,Directivos,13287201.0,13287201,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,GASTO,1.2,2,Académicos,152250958.0,152250958,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,GASTO,1.3,2,No Académicos,231966993.0,231966993,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,GASTO,1.4,2,Honorarios,42953716.0,42953716,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,GASTO,1.5,2,Viáticos,1430046.0,1430046,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,GASTO,1.6,2,Horas Extraordinarias,6365164.0,6365164,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,GASTO,1.7,2,Jornales,0.0,0,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,GASTO,1.8,2,Aportes Patronales,12793413.0,12793413,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,GASTO,2,1,Compra de Bienes y Servicios,171939938.0,171939938,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,GASTO,2.1,2,Consumos Básicos,13246149.0,13246149,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,GASTO,2.2,2,Material de Enseñanza,1763714.0,1763714,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,GASTO,2.3,2,"Servicios de Impresión, Publicidad y Difusión",6039122.0,6039122,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,GASTO,2.4,2,Arriendos de Inmuebles y Otros Arriendos,5980820.0,5980820,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,GASTO,2.5,2,Gastos en Computación,4886126.0,4886126,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,GASTO,2.6,2,Otros Servicios,140024007.0,140024007,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,GASTO,3,1,Transferencias,30046961.0,30046961,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,GASTO,3.1,2,Corporaciones de Televisión,0.0,0,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,GASTO,3.2,2,Becas Estudiantiles,29604343.0,29604343,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,GASTO,3.3,2,Fondos Centrales de Investigación,0.0,0,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,GASTO,3.4,2,Fondos Centrales de Extensión,0.0,0,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,GASTO,3.5,2,Otras Transferencias,442618.0,442618,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,GASTO,3.5.1,3,Consejo de Rectores,48280.0,48280,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,GASTO,3.5.2,3,Centros de Alumnos,0.0,0,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,GASTO,3.5.3,3,Otros,394338.0,394338,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,GASTO,4,1,Inversión Real,83228733.0,83228733,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,GASTO,4.1,2,Maquinarias y Equipos,30116744.0,30116744,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,GASTO,4.2,2,Vehículos,643632.0,643632,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,GASTO,4.3,2,Terrenos y Edificios,5000239.0,5000239,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,GASTO,4.4,2,Proyectos de Inversión,46059450.0,46059450,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,GASTO,4.5,2,Operaciones de Leasing,1408668.0,1408668,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,GASTO,5,1,Inversión Financiera,6524818.0,6524818,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,GASTO,5.1,2,Préstamos Estudiantiles,6349818.0,6349818,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,GASTO,5.1.1,3,"Préstamos Inciso Tercero, Artículo 70, Ley N° 18.591",6349818.0,6349818,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,GASTO,5.1.2,3,Otros Préstamos,0.0,0,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,GASTO,5.2,2,Compra de Títulos y Valores,175000.0,175000,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,GASTO,6,1,Servicio de la Deuda,7663029.0,7663029,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,GASTO,6.1,2,Interna,7663029.0,7663029,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,GASTO,6.2,2,Externa,0.0,0,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,GASTO,6.3,2,Proveedores,0.0,0,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,GASTO,7,1,Compromisos Pendientes,8323940.0,8323940,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2025,GASTO,8,1,Saldo Final de Caja,185085800.0,185085800,M$,INICIAL,Decreto Universitario Presupuesto 2025 UCH,Presupuesto2025.pdf
+UCH,2026,INGRESO,1,1,Ingresos de Operación,583492940.0,583492940,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,INGRESO,1.1,2,Venta de Bienes y Servicios,300019583.0,300019583,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,INGRESO,1.2,2,Renta de Inversiones,6480437.0,6480437,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,INGRESO,1.3,2,Aranceles de Matrícula,276992920.0,276992920,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,INGRESO,1.3.1,3,Derechos Básicos de Matrícula,10560657.0,10560657,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,INGRESO,1.3.2,3,Aranceles por Pago Directo,214856842.0,214856842,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,INGRESO,1.3.3,3,Aranceles de Postgrado,51575421.0,51575421,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,INGRESO,2,1,Venta de Activos,5532655.0,5532655,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,INGRESO,2.1,2,Activos Físicos,5532655.0,5532655,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,INGRESO,2.2,2,Activos Financieros,0.0,0,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,INGRESO,3,1,Transferencias,75615238.0,75615238,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,INGRESO,3.1,2,Del Sector Privado,1452545.0,1452545,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,INGRESO,3.2,2,De Organismos del Sector Público y Entidades Públicas,74162693.0,74162693,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,INGRESO,4,1,Endeudamiento,54000000.0,54000000,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,INGRESO,4.1,2,Interno,54000000.0,54000000,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,INGRESO,4.2,2,Externo,0.0,0,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,INGRESO,4.3,2,Proveedores,0.0,0,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,INGRESO,5,1,Financiamiento Fiscal,43616952.0,43616952,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,INGRESO,5.1,2,Aporte Fiscal Directo,43616952.0,43616952,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,INGRESO,5.2,2,Aporte Fiscal Indirecto,0.0,0,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,INGRESO,5.4,2,Recuperación de Préstamos por Crédito Fiscal,0.0,0,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,INGRESO,6,1,Recuperación de Otros Préstamos,7880607.0,7880607,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,INGRESO,6.1,2,"Préstamos Inciso Tercero, Artículo 70, Ley N° 18.591",7880607.0,7880607,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,INGRESO,6.2,2,Otros Préstamos,0.0,0,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,INGRESO,7,1,Otros Ingresos - Leyes Especiales,20553224.0,20553224,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,INGRESO,8,1,Saldo Inicial de Caja,177358948.0,177358948,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,1,1,Gastos en Personal,490614812.0,490614812,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,1.1,2,Directivos,16477076.0,16477076,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,1.2,2,Académicos,159191155.0,159191155,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,1.3,2,No Académicos,244321541.0,244321541,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,1.4,2,Honorarios,45638008.0,45638008,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,1.5,2,Viáticos,1854701.0,1854701,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,1.6,2,Horas Extraordinarias,7192979.0,7192979,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,1.7,2,Jornales,0.0,0,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,1.8,2,Aportes Patronales,15939352.0,15939352,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,2,1,Compra de Bienes y Servicios,180104143.0,180104143,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,2.1,2,Consumos Básicos,16476399.0,16476399,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,2.2,2,Material de Enseñanza,2351066.0,2351066,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,2.3,2,"Servicios de Impresión, Publicidad y Difusión",5862191.0,5862191,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,2.4,2,Arriendos de Inmuebles y Otros Arriendos,6208611.0,6208611,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,2.5,2,Gastos en Computación,8267883.0,8267883,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,2.6,2,Otros Servicios,140937993.0,140937993,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,3,1,Transferencias,32907595.0,32907595,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,3.1,2,Corporaciones de Televisión,0.0,0,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,3.2,2,Becas Estudiantiles,32355401.0,32355401,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,3.3,2,Fondos Centrales de Investigación,0.0,0,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,3.4,2,Fondos Centrales de Extensión,0.0,0,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,3.5,2,Otras Transferencias,552194.0,552194,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,3.5.1,3,Consejo de Rectores,51321.0,51321,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,3.5.2,3,Centros de Alumnos,0.0,0,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,3.5.3,3,Otros,500873.0,500873,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,4,1,Inversión Real,50759630.0,50759630,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,4.1,2,Maquinarias y Equipos,20164722.0,20164722,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,4.2,2,Vehículos,113300.0,113300,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,4.3,2,Terrenos y Edificios,4682437.0,4682437,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,4.4,2,Proyectos de Inversión,25750758.0,25750758,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,4.5,2,Operaciones de Leasing,48413.0,48413,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,5,1,Inversión Financiera,7880607.0,7880607,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,5.1,2,Préstamos Estudiantiles,7880607.0,7880607,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,5.1.1,3,"Préstamos Inciso Tercero, Artículo 70, Ley N° 18.591",7880607.0,7880607,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,5.1.2,3,Otros Préstamos,0.0,0,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,5.2,2,Compra de Títulos y Valores,0.0,0,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,6,1,Servicio de la Deuda,8714581.0,8714581,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,6.1,2,Interna,8714581.0,8714581,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,6.2,2,Externa,0.0,0,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,6.3,2,Proveedores,0.0,0,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,7,1,Compromisos Pendientes,13021484.0,13021484,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+UCH,2026,GASTO,8,1,Saldo Final de Caja,184047712.0,184047712,M$,INICIAL,Decreto Universitario Presupuesto 2026 UCH,Presupuesto2026 (1).pdf
+USACH,2026,INGRESO,1,1,Ingresos de Operación,43375452.0,43375452,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,INGRESO,1.1,2,Venta de Bienes y Servicios,7296949.0,7296949,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,INGRESO,1.2,2,Renta de Inversiones,1182908.0,1182908,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,INGRESO,1.3,2,Aranceles de Matrícula,34895595.0,34895595,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,INGRESO,1.3.1,3,Derechos Básicos de Matrícula,2144920.0,2144920,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,INGRESO,1.3.2,3,Aranceles por Pago Directo,29448181.0,29448181,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,INGRESO,1.3.3,3,Aranceles de Postgrado,3302494.0,3302494,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,INGRESO,2,1,Venta de Activos,1800000.0,1800000,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,INGRESO,2.1,2,Activos Físicos,1800000.0,1800000,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,INGRESO,3,1,Transferencias,111659169.0,111659169,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,INGRESO,3.1,2,Del Sector Privado,1070000.0,1070000,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,INGRESO,3.2,2,De Organismos del Sector Público y Entidades Públicas,110589169.0,110589169,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,INGRESO,4,1,Endeudamiento,5134068.0,5134068,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,INGRESO,4.1,2,Interno,5134068.0,5134068,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,INGRESO,5,1,Financiamiento Fiscal,20752128.0,20752128,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,INGRESO,5.1,2,Aporte Fiscal Directo,12634579.0,12634579,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,INGRESO,5.2,2,Aporte Fiscal Indirecto,0.0,0,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,INGRESO,5.4,2,Recuperación de Préstamos por Crédito Fiscal,8117549.0,8117549,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,INGRESO,6,1,Recuperación de Otros Préstamos,597400.0,597400,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,INGRESO,6.1,2,"Préstamos Inciso Tercero, Artículo 70, Ley N° 18.591",0.0,0,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,INGRESO,6.2,2,Otros Préstamos,597400.0,597400,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,INGRESO,7,1,Otros Ingresos - Leyes Especiales,14231228.0,14231228,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,INGRESO,8,1,Saldo Inicial de Caja,43923280.0,43923280,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,GASTO,1,1,Gastos en Personal,154043349.0,154043349,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,GASTO,1.1,2,Directivos,2135576.0,2135576,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,GASTO,1.2,2,Académicos,66489227.0,66489227,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,GASTO,1.3,2,No Académicos,51151544.0,51151544,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,GASTO,1.4,2,Honorarios,29420377.0,29420377,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,GASTO,1.5,2,Viáticos,569431.0,569431,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,GASTO,1.6,2,Horas Extraordinarias,340000.0,340000,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,GASTO,1.7,2,Jornales,0.0,0,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,GASTO,1.8,2,Aportes Patronales,3937194.0,3937194,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,GASTO,2,1,Compra de Bienes y Servicios,22682107.0,22682107,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,GASTO,2.1,2,Consumos Básicos,3699335.0,3699335,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,GASTO,2.2,2,Material de Enseñanza,5111596.0,5111596,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,GASTO,2.3,2,"Servicios de Impresión, Publicidad y Difusión",1300742.0,1300742,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,GASTO,2.4,2,Arriendos de Inmuebles y Otros Arriendos,1088517.0,1088517,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,GASTO,2.5,2,Gastos en Computación,3110973.0,3110973,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,GASTO,2.6,2,Otros Servicios,8370944.0,8370944,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,GASTO,3,1,Transferencias,22254763.0,22254763,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,GASTO,3.2,2,Becas Estudiantiles,5592018.0,5592018,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,GASTO,3.3,2,Fondos Centrales de Investigación,4482819.0,4482819,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,GASTO,3.5,2,Otras Transferencias,12179926.0,12179926,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,GASTO,3.5.1,3,Consejo de Rectores,70000.0,70000,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,GASTO,3.5.2,3,Centros de Alumnos,59599.0,59599,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,GASTO,3.5.3,3,Otros,12050327.0,12050327,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,GASTO,4,1,Inversión Real,9816474.0,9816474,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,GASTO,4.1,2,Maquinarias y Equipos,8788584.0,8788584,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,GASTO,4.2,2,Vehículos,0.0,0,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,GASTO,4.3,2,Terrenos y Edificios,0.0,0,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,GASTO,4.4,2,Proyectos de Inversión,1027890.0,1027890,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,GASTO,4.5,2,Operaciones de Leasing,0.0,0,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,GASTO,5,1,Inversión Financiera,0.0,0,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,GASTO,5.1,2,Préstamos Estudiantiles,0.0,0,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,GASTO,6,1,Servicio de la Deuda,4438647.0,4438647,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,GASTO,6.1,2,Interna,4438647.0,4438647,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,GASTO,7,1,Compromisos Pendientes,15803825.0,15803825,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+USACH,2026,GASTO,8,1,Saldo Final de Caja,12433560.0,12433560,M$,INICIAL,Decreto N°26/2025 USACH (Presupuesto 2026),Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF
+UBB,2025,INGRESO,1,1,Ingresos de Operación,11905590.0,11905590,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,INGRESO,1.1,2,Venta de Bienes y Servicios,1153000.0,1153000,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,INGRESO,1.2,2,Renta de Inversiones,7600.0,7600,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,INGRESO,1.3,2,Aranceles de Matrícula,10744990.0,10744990,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,INGRESO,1.3.1,3,Derechos Básicos de Matrícula,379742.0,379742,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,INGRESO,1.3.2,3,Aranceles por Pago Directo,9865248.0,9865248,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,INGRESO,1.3.3,3,Aranceles de Postgrado,500000.0,500000,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,INGRESO,2,1,Venta de Activos,0.0,0,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,INGRESO,3,1,Transferencias,40847024.0,40847024,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,INGRESO,3.1,2,Del Sector Privado,10000.0,10000,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,INGRESO,3.2,2,De Organismos del Sector Público y Entidades Públicas,40837024.0,40837024,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,INGRESO,4,1,Endeudamiento,2000000.0,2000000,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,INGRESO,4.1,2,Interno,2000000.0,2000000,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,INGRESO,5,1,Financiamiento Fiscal,10323910.0,10323910,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,INGRESO,5.1,2,Aporte Fiscal Directo,10323910.0,10323910,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,INGRESO,6,1,Recuperación de Otros Préstamos,45000.0,45000,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,INGRESO,6.2,2,Otros Préstamos,45000.0,45000,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,INGRESO,7,1,Otros Ingresos - Leyes Especiales,4804000.0,4804000,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,INGRESO,8,1,Saldo Inicial de Caja,15434563.0,15434563,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,GASTO,1,1,Gastos en Personal,46984450.0,46984450,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,GASTO,1.1,2,Directivos,5415080.0,5415080,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,GASTO,1.2,2,Académicos,18073166.0,18073166,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,GASTO,1.3,2,No Académicos,12925434.0,12925434,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,GASTO,1.4,2,Honorarios,9773136.0,9773136,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,GASTO,1.5,2,Viáticos,131935.0,131935,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,GASTO,1.6,2,Horas Extraordinarias,14904.0,14904,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,GASTO,1.7,2,Jornales,0.0,0,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,GASTO,1.8,2,Aportes Patronales,650795.0,650795,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,GASTO,2,1,Compra de Bienes y Servicios,13325869.0,13325869,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,GASTO,2.1,2,Consumos Básicos,1420539.0,1420539,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,GASTO,2.2,2,Material de Enseñanza,444850.0,444850,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,GASTO,2.3,2,"Servicios de Impresión, Publicidad y Difusión",419466.0,419466,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,GASTO,2.4,2,Arriendos de Inmuebles y Otros Arriendos,339639.0,339639,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,GASTO,2.5,2,Gastos en Computación,1135183.0,1135183,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,GASTO,2.6,2,Otros Servicios,9566192.0,9566192,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,GASTO,3,1,Transferencias,3700388.0,3700388,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,GASTO,3.1,2,Corporaciones de Televisión,0.0,0,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,GASTO,3.2,2,Becas Estudiantiles,1315118.0,1315118,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,GASTO,3.3,2,Fondos Centrales de Investigación,105000.0,105000,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,GASTO,3.4,2,Fondos Centrales de Extensión,31200.0,31200,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,GASTO,3.5,2,Otras Transferencias,2249070.0,2249070,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,GASTO,3.5.1,3,Consejo de Rectores,30000.0,30000,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,GASTO,3.5.2,3,Centros de Alumnos,201000.0,201000,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,GASTO,3.5.3,3,Otros,2018070.0,2018070,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,GASTO,3.6,2,Cumplimiento Art. 113 Ley N° 18.768,0.0,0,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,GASTO,4,1,Inversión Real,2600000.0,2600000,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,GASTO,4.1,2,Maquinarias y Equipos,600000.0,600000,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,GASTO,4.2,2,Vehículos,0.0,0,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,GASTO,4.3,2,Terrenos y Edificios,2000000.0,2000000,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,GASTO,4.4,2,Proyectos de Inversión,0.0,0,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,GASTO,4.5,2,Operaciones de Leasing,0.0,0,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,GASTO,5,1,Inversión Financiera,31000.0,31000,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,GASTO,5.1,2,Préstamos Estudiantiles,31000.0,31000,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,GASTO,5.1.2,3,Otros Préstamos,31000.0,31000,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,GASTO,5.2,2,Compra de Títulos y Valores,0.0,0,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,GASTO,6,1,Servicio de la Deuda,2060000.0,2060000,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,GASTO,6.1,2,Interna,2060000.0,2060000,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,GASTO,6.2,2,Externa,0.0,0,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,GASTO,6.3,2,Proveedores,0.0,0,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,GASTO,7,1,Compromisos Pendientes,8656506.0,8656506,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UBB,2025,GASTO,8,1,Saldo Final de Caja,8001874.0,8001874,M$,INICIAL,Decreto N°22/2024 UBB (Presupuesto 2025),DECRETO_22_2024.pdf
+UTEM,2025,INGRESO,1,1,Ingresos de Operación,36103812.0,36103812,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,INGRESO,1.1,2,Venta de Bienes y Servicios,1745250.0,1745250,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,INGRESO,1.2,2,Renta de Inversiones,994050.0,994050,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,INGRESO,1.3,2,Aranceles de Matrícula,33364512.0,33364512,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,INGRESO,1.3.1,3,Derechos Básicos de Matrícula,340000.0,340000,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,INGRESO,1.3.2,3,Aranceles por Pago Directo,32324512.0,32324512,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,INGRESO,1.3.3,3,Aranceles de Postgrado,700000.0,700000,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,INGRESO,2,1,Venta de Activos,0.0,0,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,INGRESO,2.1,2,Activos Físicos,0.0,0,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,INGRESO,2.2,2,Activos Financieros,0.0,0,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,INGRESO,3,1,Transferencias,30648048.0,30648048,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,INGRESO,3.1,2,Del Sector Privado,138278.0,138278,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,INGRESO,3.2,2,De Organismos del Sector Público y Entidades Públicas,30509770.0,30509770,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,INGRESO,4,1,Endeudamiento,0.0,0,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,INGRESO,4.1,2,Interno,0.0,0,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,INGRESO,4.2,2,Externo,0.0,0,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,INGRESO,4.3,2,Proveedores,0.0,0,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,INGRESO,5,1,Financiamiento Fiscal,5610882.0,5610882,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,INGRESO,5.1,2,Aporte Fiscal Directo,5610882.0,5610882,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,INGRESO,5.2,2,Aporte Fiscal Indirecto,0.0,0,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,INGRESO,5.4,2,Recuperación de Préstamos por Crédito Fiscal,0.0,0,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,INGRESO,6,1,Recuperación de Otros Préstamos,3594014.0,3594014,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,INGRESO,6.1,2,"Préstamos Inciso Tercero, Artículo 70, Ley N° 18.591",2870824.0,2870824,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,INGRESO,6.2,2,Otros Préstamos,723190.0,723190,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,INGRESO,7,1,Otros Ingresos - Leyes Especiales,5165000.0,5165000,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,INGRESO,8,1,Saldo Inicial de Caja,37850445.0,37850445,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,GASTO,1,1,Gastos en Personal,46053508.0,46053508,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,GASTO,1.1,2,Directivos,1211114.0,1211114,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,GASTO,1.2,2,Académicos,14490504.0,14490504,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,GASTO,1.3,2,No Académicos,21650310.0,21650310,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,GASTO,1.4,2,Honorarios,6929054.0,6929054,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,GASTO,1.5,2,Viáticos,249308.0,249308,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,GASTO,1.6,2,Horas Extraordinarias,232000.0,232000,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,GASTO,1.7,2,Jornales,0.0,0,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,GASTO,1.8,2,Aportes Patronales,1291218.0,1291218,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,GASTO,2,1,Compra de Bienes y Servicios,13957012.0,13957012,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,GASTO,2.1,2,Consumos Básicos,902420.0,902420,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,GASTO,2.2,2,Material de Enseñanza,1447105.0,1447105,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,GASTO,2.3,2,"Servicios de Impresión, Publicidad y Difusión",2167170.0,2167170,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,GASTO,2.4,2,Arriendos de Inmuebles y Otros Arriendos,936538.0,936538,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,GASTO,2.5,2,Gastos en Computación,1768481.0,1768481,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,GASTO,2.6,2,Otros Servicios,6735298.0,6735298,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,GASTO,3,1,Transferencias,26510459.0,26510459,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,GASTO,3.1,2,Corporaciones de Televisión,0.0,0,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,GASTO,3.2,2,Becas Estudiantiles,21775829.0,21775829,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,GASTO,3.3,2,Fondos Centrales de Investigación,150000.0,150000,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,GASTO,3.4,2,Fondos Centrales de Extensión,0.0,0,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,GASTO,3.5,2,Otras Transferencias,4584630.0,4584630,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,GASTO,3.5.1,3,Consejo de Rectores,30000.0,30000,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,GASTO,3.5.2,3,Centros de Alumnos,160000.0,160000,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,GASTO,3.5.3,3,Otros,4394630.0,4394630,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,GASTO,4,1,Inversión Real,10420000.0,10420000,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,GASTO,4.1,2,Maquinarias y Equipos,2840000.0,2840000,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,GASTO,4.2,2,Vehículos,100000.0,100000,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,GASTO,4.3,2,Terrenos y Edificios,5980000.0,5980000,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,GASTO,4.4,2,Proyectos de Inversión,0.0,0,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,GASTO,4.5,2,Operaciones de Leasing,1500000.0,1500000,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,GASTO,5,1,Inversión Financiera,2870824.0,2870824,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,GASTO,5.1,2,Préstamos Estudiantiles,2870824.0,2870824,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,GASTO,5.1.1,3,"Préstamos Inciso Tercero, Artículo 70, Ley N° 18.591",2870824.0,2870824,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,GASTO,5.1.2,3,Otros Préstamos,0.0,0,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,GASTO,5.2,2,Compra de Títulos y Valores,0.0,0,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,GASTO,6,1,Servicio de la Deuda,440000.0,440000,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,GASTO,6.1,2,Interna,440000.0,440000,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,GASTO,6.2,2,Externa,0.0,0,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,GASTO,6.3,2,Proveedores,0.0,0,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,GASTO,7,1,Compromisos Pendientes,6450000.0,6450000,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2025,GASTO,8,1,Saldo Final de Caja,12270398.0,12270398,M$,MODIFICADO,Decreto N°7/2024 + Modificación Decreto N°23/2025 UTEM (Vigente 2025),DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf
+UTEM,2026,INGRESO,1,1,Ingresos de Operación,39441200.0,39441200,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,INGRESO,1.1,2,Venta de Bienes y Servicios,2045250.0,2045250,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,INGRESO,1.2,2,Renta de Inversiones,996966.0,996966,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,INGRESO,1.3,2,Aranceles de Matrícula,36398984.0,36398984,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,INGRESO,1.3.1,3,Derechos Básicos de Matrícula,229440.0,229440,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,INGRESO,1.3.2,3,Aranceles por Pago Directo,35069544.0,35069544,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,INGRESO,1.3.3,3,Aranceles de Postgrado,1100000.0,1100000,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,INGRESO,2,1,Venta de Activos,0.0,0,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,INGRESO,2.1,2,Activos Físicos,0.0,0,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,INGRESO,2.2,2,Activos Financieros,0.0,0,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,INGRESO,3,1,Transferencias,10039534.0,10039534,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,INGRESO,3.1,2,Del Sector Privado,90000.0,90000,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,INGRESO,3.2,2,De Organismos del Sector Público y Entidades Públicas,9949534.0,9949534,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,INGRESO,4,1,Endeudamiento,0.0,0,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,INGRESO,4.1,2,Interno,0.0,0,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,INGRESO,4.2,2,Externo,0.0,0,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,INGRESO,4.3,2,Proveedores,0.0,0,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,INGRESO,5,1,Financiamiento Fiscal,5784819.0,5784819,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,INGRESO,5.1,2,Aporte Fiscal Directo,5784819.0,5784819,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,INGRESO,5.2,2,Aporte Fiscal Indirecto,0.0,0,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,INGRESO,5.4,2,Recuperación de Préstamos por Crédito Fiscal,0.0,0,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,INGRESO,6,1,Recuperación de Otros Préstamos,625683.0,625683,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,INGRESO,6.1,2,"Préstamos Inciso Tercero, Artículo 70, Ley N° 18.591",0.0,0,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,INGRESO,6.2,2,Otros Préstamos,625683.0,625683,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,INGRESO,7,1,Otros Ingresos - Leyes Especiales,3927233.0,3927233,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,INGRESO,8,1,Saldo Inicial de Caja,30534406.0,30534406,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,GASTO,1,1,Gastos en Personal,48738534.0,48738534,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,GASTO,1.1,2,Directivos,1221713.0,1221713,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,GASTO,1.2,2,Académicos,16156193.0,16156193,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,GASTO,1.3,2,No Académicos,23090624.0,23090624,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,GASTO,1.4,2,Honorarios,6307634.0,6307634,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,GASTO,1.5,2,Viáticos,284000.0,284000,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,GASTO,1.6,2,Horas Extraordinarias,230000.0,230000,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,GASTO,1.7,2,Jornales,0.0,0,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,GASTO,1.8,2,Aportes Patronales,1448370.0,1448370,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,GASTO,2,1,Compra de Bienes y Servicios,13262715.0,13262715,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,GASTO,2.1,2,Consumos Básicos,906500.0,906500,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,GASTO,2.2,2,Material de Enseñanza,1329000.0,1329000,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,GASTO,2.3,2,"Servicios de Impresión, Publicidad y Difusión",1704070.0,1704070,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,GASTO,2.4,2,Arriendos de Inmuebles y Otros Arriendos,957400.0,957400,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,GASTO,2.5,2,Gastos en Computación,1893000.0,1893000,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,GASTO,2.6,2,Otros Servicios,6472745.0,6472745,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,GASTO,3,1,Transferencias,4509010.0,4509010,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,GASTO,3.1,2,Corporaciones de Televisión,0.0,0,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,GASTO,3.2,2,Becas Estudiantiles,793800.0,793800,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,GASTO,3.3,2,Fondos Centrales de Investigación,184000.0,184000,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,GASTO,3.4,2,Fondos Centrales de Extensión,0.0,0,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,GASTO,3.5,2,Otras Transferencias,3531210.0,3531210,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,GASTO,3.5.1,3,Consejo de Rectores,30000.0,30000,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,GASTO,3.5.2,3,Centros de Alumnos,130000.0,130000,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,GASTO,3.5.3,3,Otros,3371210.0,3371210,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,GASTO,4,1,Inversión Real,5080450.0,5080450,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,GASTO,4.1,2,Maquinarias y Equipos,2935450.0,2935450,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,GASTO,4.2,2,Vehículos,0.0,0,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,GASTO,4.3,2,Terrenos y Edificios,1985000.0,1985000,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,GASTO,4.4,2,Proyectos de Inversión,0.0,0,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,GASTO,4.5,2,Operaciones de Leasing,160000.0,160000,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,GASTO,5,1,Inversión Financiera,0.0,0,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,GASTO,5.1,2,Préstamos Estudiantiles,0.0,0,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,GASTO,5.1.1,3,"Préstamos Inciso Tercero, Artículo 70, Ley N° 18.591",0.0,0,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,GASTO,5.1.2,3,Otros Préstamos,0.0,0,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,GASTO,5.2,2,Compra de Títulos y Valores,0.0,0,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,GASTO,6,1,Servicio de la Deuda,460000.0,460000,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,GASTO,6.1,2,Interna,460000.0,460000,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,GASTO,6.2,2,Externa,0.0,0,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,GASTO,6.3,2,Proveedores,0.0,0,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,GASTO,7,1,Compromisos Pendientes,3695500.0,3695500,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UTEM,2026,GASTO,8,1,Saldo Final de Caja,14606666.0,14606666,M$,INICIAL,Decreto N°1/2026 UTEM (Presupuesto 2026),DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf
+UMCE,2025,INGRESO,1,1,Ingresos de Operación,12661930.0,12661930,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,INGRESO,1.1,2,Venta de Bienes y Servicios,600000.0,600000,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,INGRESO,1.2,2,Renta de Inversiones,93680.0,93680,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,INGRESO,1.3,2,Aranceles de Matrícula,11968250.0,11968250,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,INGRESO,1.3.1,3,Derechos Básicos de Matrícula,263000.0,263000,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,INGRESO,1.3.2,3,Aranceles por Pago Directo,11405250.0,11405250,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,INGRESO,1.3.3,3,Aranceles de Postgrado,300000.0,300000,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,INGRESO,2,1,Venta de Activos,0.0,0,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,INGRESO,2.1,2,Activos Físicos,0.0,0,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,INGRESO,2.2,2,Activos Financieros,0.0,0,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,INGRESO,3,1,Transferencias,5395000.0,5395000,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,INGRESO,3.1,2,Del Sector Privado,20000.0,20000,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,INGRESO,3.2,2,De Organismos del Sector Público y Entidades Públicas,5375000.0,5375000,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,INGRESO,4,1,Endeudamiento,0.0,0,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,INGRESO,4.1,2,Interno,0.0,0,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,INGRESO,4.2,2,Externo,0.0,0,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,INGRESO,4.3,2,Proveedores,0.0,0,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,INGRESO,5,1,Financiamiento Fiscal,4720137.0,4720137,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,INGRESO,5.1,2,Aporte Fiscal Directo,4720137.0,4720137,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,INGRESO,5.2,2,Aporte Fiscal Indirecto,0.0,0,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,INGRESO,5.4,2,Recuperación de Préstamos por Crédito Fiscal,0.0,0,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,INGRESO,6,1,Recuperación de Otros Préstamos,0.0,0,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,INGRESO,6.1,2,"Préstamos Inciso Tercero, Artículo 70, Ley N° 18.591",0.0,0,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,INGRESO,6.2,2,Otros Préstamos,0.0,0,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,INGRESO,7,1,Otros Ingresos - Leyes Especiales,230000.0,230000,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,INGRESO,8,1,Saldo Inicial de Caja,11104203.0,11104203,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,GASTO,1,1,Gastos en Personal,21220396.0,21220396,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,GASTO,1.1,2,Directivos,1557000.0,1557000,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,GASTO,1.2,2,Académicos,8163000.0,8163000,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,GASTO,1.3,2,No Académicos,7054000.0,7054000,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,GASTO,1.4,2,Honorarios,4000000.0,4000000,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,GASTO,1.5,2,Viáticos,37690.0,37690,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,GASTO,1.6,2,Horas Extraordinarias,90000.0,90000,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,GASTO,1.7,2,Jornales,0.0,0,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,GASTO,1.8,2,Aportes Patronales,318706.0,318706,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,GASTO,2,1,Compra de Bienes y Servicios,2190000.0,2190000,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,GASTO,2.1,2,Consumos Básicos,450000.0,450000,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,GASTO,2.2,2,Material de Enseñanza,150000.0,150000,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,GASTO,2.3,2,"Servicios de Impresión, Publicidad y Difusión",300000.0,300000,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,GASTO,2.4,2,Arriendos de Inmuebles y Otros Arriendos,90000.0,90000,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,GASTO,2.5,2,Gastos en Computación,400000.0,400000,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,GASTO,2.6,2,Otros Servicios,800000.0,800000,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,GASTO,3,1,Transferencias,2394160.0,2394160,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,GASTO,3.1,2,Corporaciones de Televisión,0.0,0,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,GASTO,3.2,2,Becas Estudiantiles,200000.0,200000,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,GASTO,3.3,2,Fondos Centrales de Investigación,400000.0,400000,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,GASTO,3.4,2,Fondos Centrales de Extensión,74160.0,74160,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,GASTO,3.5,2,Otras Transferencias,1720000.0,1720000,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,GASTO,3.5.1,3,Consejo de Rectores,20000.0,20000,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,GASTO,3.5.2,3,Centros de Alumnos,0.0,0,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,GASTO,3.5.3,3,Otros,1700000.0,1700000,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,GASTO,3.6,2,Cumplimiento Art. 113 Ley N° 18.768,0.0,0,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,GASTO,4,1,Inversión Real,4500000.0,4500000,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,GASTO,4.1,2,Maquinarias y Equipos,1500000.0,1500000,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,GASTO,4.2,2,Vehículos,0.0,0,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,GASTO,4.3,2,Terrenos y Edificios,0.0,0,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,GASTO,4.4,2,Proyectos de Inversión,3000000.0,3000000,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,GASTO,4.5,2,Operaciones de Leasing,0.0,0,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,GASTO,5,1,Inversión Financiera,0.0,0,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,GASTO,5.1,2,Préstamos Estudiantiles,0.0,0,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,GASTO,5.1.1,3,"Préstamos Inciso Tercero, Artículo 70, Ley N° 18.591",0.0,0,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,GASTO,5.1.2,3,Otros Préstamos,0.0,0,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,GASTO,5.2,2,Compra de Títulos y Valores,0.0,0,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,GASTO,6,1,Servicio de la Deuda,42000.0,42000,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,GASTO,6.1,2,Interna,0.0,0,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,GASTO,6.2,2,Externa,42000.0,42000,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,GASTO,6.3,2,Proveedores,0.0,0,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,GASTO,7,1,Compromisos Pendientes,300000.0,300000,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UMCE,2025,GASTO,8,1,Saldo Final de Caja,3464714.0,3464714,M$,INICIAL,Resolución Afecta N°133/2024 UMCE (Presupuesto 2025),presupuesto_umce_2025.pdf
+UTALCA,2025,INGRESO,1,1,Ingresos de Operación,57529446.0,57529446,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,INGRESO,1.1,2,Venta de Bienes y Servicios,5194825.0,5194825,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,INGRESO,1.2,2,Renta de Inversiones,1330163.0,1330163,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,INGRESO,1.3,2,Aranceles de Matrícula,51004458.0,51004458,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,INGRESO,1.3.1,3,Derechos Básicos de Matrícula,2171078.0,2171078,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,INGRESO,1.3.2,3,Aranceles por Pago Directo,48046636.0,48046636,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,INGRESO,1.3.3,3,Aranceles de Postgrado,786744.0,786744,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,INGRESO,2,1,Venta de Activos,2140.0,2140,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,INGRESO,2.1,2,Activos Físicos,2140.0,2140,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,INGRESO,2.2,2,Activos Financieros,0.0,0,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,INGRESO,3,1,Transferencias,18651641.0,18651641,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,INGRESO,3.1,2,Del Sector Privado,0.0,0,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,INGRESO,3.2,2,De Organismos del Sector Público y Entidades Públicas,18651641.0,18651641,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,INGRESO,4,1,Endeudamiento,0.0,0,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,INGRESO,4.1,2,Interno,0.0,0,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,INGRESO,4.2,2,Externo,0.0,0,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,INGRESO,4.3,2,Proveedores,0.0,0,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,INGRESO,5,1,Financiamiento Fiscal,20238339.0,20238339,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,INGRESO,5.1,2,Aporte Fiscal Directo,20238339.0,20238339,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,INGRESO,5.2,2,Aporte Fiscal Indirecto,0.0,0,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,INGRESO,5.3,2,Pagarés Universitarios de la Tesorería General de la República,0.0,0,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,INGRESO,5.4,2,Recuperación de Préstamos por Crédito Fiscal,0.0,0,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,INGRESO,6,1,Recuperación de Otros Préstamos,64756.0,64756,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,INGRESO,6.1,2,"Préstamos Inciso Tercero, Artículo 70, Ley N° 18.591",0.0,0,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,INGRESO,6.2,2,Otros Préstamos,64756.0,64756,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,INGRESO,7,1,Otros Ingresos - Leyes Especiales,7856542.0,7856542,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,INGRESO,8,1,Saldo Inicial de Caja,51102672.0,51102672,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,1,1,Gastos en Personal,65805920.0,65805920,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,1.1,2,Directivos,611625.0,611625,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,1.2,2,Académicos,37465145.0,37465145,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,1.3,2,No Académicos,17802507.0,17802507,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,1.4,2,Honorarios,8123174.0,8123174,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,1.5,2,Viáticos,580093.0,580093,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,1.6,2,Horas Extraordinarias,0.0,0,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,1.7,2,Jornales,0.0,0,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,1.8,2,Aportes Patronales,1223376.0,1223376,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,2,1,Compra de Bienes y Servicios,19921827.0,19921827,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,2.1,2,Consumos Básicos,4857742.0,4857742,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,2.2,2,Material de Enseñanza,1715001.0,1715001,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,2.3,2,"Servicios de Impresión, Publicidad y Difusión",1030665.0,1030665,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,2.4,2,Arriendos de Inmuebles y Otros Arriendos,669442.0,669442,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,2.5,2,Gastos en Computación,874868.0,874868,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,2.6,2,Otros Servicios,10774109.0,10774109,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,3,1,Transferencias,3661152.0,3661152,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,3.1,2,Corporaciones de Televisión,0.0,0,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,3.2,2,Becas Estudiantiles,1846141.0,1846141,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,3.3,2,Fondos Centrales de Investigación,0.0,0,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,3.4,2,Fondos Centrales de Extensión,0.0,0,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,3.5,2,Otras Transferencias,1815011.0,1815011,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,3.5.1,3,Consejo de Rectores,66922.0,66922,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,3.5.2,3,Centros de Alumnos,150211.0,150211,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,3.5.3,3,Otros,1597878.0,1597878,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,3.6,2,Cumplimiento Art. 113 Ley N° 18.768,0.0,0,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,4,1,Inversión Real,6898142.0,6898142,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,4.1,2,Maquinarias y Equipos,5646822.0,5646822,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,4.2,2,Vehículos,21622.0,21622,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,4.3,2,Terrenos y Edificios,1229698.0,1229698,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,4.4,2,Proyectos de Inversión,0.0,0,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,4.5,2,Operaciones de Leasing,0.0,0,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,5,1,Inversión Financiera,31859257.0,31859257,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,5.1,2,Préstamos Estudiantiles,359257.0,359257,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,5.1.1,3,"Préstamos Inciso Tercero, Artículo 70, Ley N° 18.591",359257.0,359257,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,5.1.2,3,Otros Préstamos,0.0,0,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,5.2,2,Compra de Títulos y Valores,31500000.0,31500000,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,6,1,Servicio de la Deuda,2077385.0,2077385,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,6.1,2,Interna,2077385.0,2077385,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,6.2,2,Externa,0.0,0,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,6.3,2,Proveedores,0.0,0,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,7,1,Compromisos Pendientes,3219579.0,3219579,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2025,GASTO,8,1,Saldo Final de Caja,22002274.0,22002274,M$,REFORMULADO,Decreto Universitario N°24/2025 UTALCA (Reformulación 2025),DU-24-2025.pdf
+UTALCA,2026,INGRESO,1,1,Ingresos de Operación,64594694.0,64594694,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,INGRESO,1.1,2,Venta de Bienes y Servicios,4908046.0,4908046,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,INGRESO,1.2,2,Renta de Inversiones,1698740.0,1698740,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,INGRESO,1.3,2,Aranceles de Matrícula,57987908.0,57987908,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,INGRESO,1.3.1,3,Derechos Básicos de Matrícula,1325448.0,1325448,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,INGRESO,1.3.2,3,Aranceles por Pago Directo,55761559.0,55761559,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,INGRESO,1.3.3,3,Aranceles de Postgrado,900901.0,900901,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,INGRESO,2,1,Venta de Activos,25000.0,25000,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,INGRESO,2.1,2,Activos Físicos,25000.0,25000,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,INGRESO,2.2,2,Activos Financieros,0.0,0,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,INGRESO,3,1,Transferencias,17419022.0,17419022,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,INGRESO,3.1,2,Del Sector Privado,0.0,0,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,INGRESO,3.2,2,De Organismos del Sector Público y Entidades Públicas,17419022.0,17419022,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,INGRESO,4,1,Endeudamiento,0.0,0,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,INGRESO,4.1,2,Interno,0.0,0,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,INGRESO,4.2,2,Externo,0.0,0,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,INGRESO,4.3,2,Proveedores,0.0,0,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,INGRESO,5,1,Financiamiento Fiscal,20909104.0,20909104,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,INGRESO,5.1,2,Aporte Fiscal Directo,20909104.0,20909104,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,INGRESO,5.2,2,Aporte Fiscal Indirecto,0.0,0,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,INGRESO,5.3,2,Pagarés Universitarios de la Tesorería General de la República,0.0,0,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,INGRESO,5.4,2,Recuperación de Préstamos por Crédito Fiscal,0.0,0,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,INGRESO,6,1,Recuperación de Otros Préstamos,50000.0,50000,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,INGRESO,6.2,2,Otros Préstamos,50000.0,50000,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,INGRESO,7,1,Otros Ingresos - Leyes Especiales,7288376.0,7288376,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,INGRESO,8,1,Saldo Inicial de Caja,50216748.0,50216748,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,1,1,Gastos en Personal,71226960.0,71226960,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,1.1,2,Directivos,623268.0,623268,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,1.2,2,Académicos,40669840.0,40669840,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,1.3,2,No Académicos,19429685.0,19429685,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,1.4,2,Honorarios,8384335.0,8384335,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,1.5,2,Viáticos,578791.0,578791,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,1.6,2,Horas Extraordinarias,0.0,0,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,1.7,2,Jornales,0.0,0,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,1.8,2,Aportes Patronales,1541041.0,1541041,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,2,1,Compra de Bienes y Servicios,20628890.0,20628890,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,2.1,2,Consumos Básicos,2757013.0,2757013,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,2.2,2,Material de Enseñanza,1542361.0,1542361,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,2.3,2,"Servicios de Impresión, Publicidad y Difusión",995539.0,995539,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,2.4,2,Arriendos de Inmuebles y Otros Arriendos,572152.0,572152,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,2.5,2,Gastos en Computación,860377.0,860377,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,2.6,2,Otros Servicios,13901448.0,13901448,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,3,1,Transferencias,2914548.0,2914548,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,3.1,2,Corporaciones de Televisión,0.0,0,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,3.2,2,Becas Estudiantiles,1577243.0,1577243,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,3.3,2,Fondos Centrales de Investigación,0.0,0,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,3.4,2,Fondos Centrales de Extensión,0.0,0,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,3.5,2,Otras Transferencias,1337305.0,1337305,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,3.5.1,3,Consejo de Rectores,68929.0,68929,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,3.5.2,3,Centros de Alumnos,87539.0,87539,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,3.5.3,3,Otros,1180837.0,1180837,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,3.6,2,Cumplimiento Art. 113 Ley N° 18.768,0.0,0,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,4,1,Inversión Real,14751850.0,14751850,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,4.1,2,Maquinarias y Equipos,5996146.0,5996146,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,4.2,2,Vehículos,0.0,0,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,4.3,2,Terrenos y Edificios,8755704.0,8755704,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,4.4,2,Proyectos de Inversión,0.0,0,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,4.5,2,Operaciones de Leasing,0.0,0,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,5,1,Inversión Financiera,26350000.0,26350000,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,5.1,2,Préstamos Estudiantiles,350000.0,350000,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,5.1.1,3,"Préstamos Inciso Tercero, Artículo 70, Ley N° 18.591",350000.0,350000,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,5.1.2,3,Otros Préstamos,0.0,0,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,5.2,2,Compra de Títulos y Valores,26000000.0,26000000,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,6,1,Servicio de la Deuda,1950000.0,1950000,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,6.1,2,Interna,1950000.0,1950000,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,6.2,2,Externa,0.0,0,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,6.3,2,Proveedores,0.0,0,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,7,1,Compromisos Pendientes,4757176.0,4757176,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UTALCA,2026,GASTO,8,1,Saldo Final de Caja,17923520.0,17923520,M$,INICIAL,Decreto Universitario N°22/2025 UTALCA (Presupuesto 2026),DU-22-2025.pdf
+UFRO,2025,INGRESO,1,1,Ingresos de Operación,35275432.778,35275432778,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,INGRESO,1.1,2,Venta de Bienes y Servicios,15396539.659,15396539659,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,INGRESO,1.2,2,Renta de Inversiones,0.358,358,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,INGRESO,1.3,2,Aranceles de Matrícula,19878892.761,19878892761,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,INGRESO,1.3.1,3,Derechos Básicos de Matrícula,294277.304,294277304,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,INGRESO,1.3.2,3,Aranceles por Pago Directo,13834637.597,13834637597,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,INGRESO,1.3.3,3,Aranceles de Postgrado,5749977.86,5749977860,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,INGRESO,2,1,Venta de Activos,0.0,0,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,INGRESO,2.1,2,Activos Físicos,0.0,0,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,INGRESO,2.2,2,Activos Financieros,0.0,0,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,INGRESO,3,1,Transferencias,44125428.929,44125428929,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,INGRESO,3.1,2,Del Sector Privado,90808.145,90808145,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,INGRESO,3.2,2,De Organismos del Sector Público y Entidades Públicas,44034620.784,44034620784,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,INGRESO,4,1,Endeudamiento,0.0,0,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,INGRESO,4.1,2,Interno,0.0,0,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,INGRESO,4.2,2,Externo,0.0,0,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,INGRESO,4.3,2,Proveedores,0.0,0,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,INGRESO,5,1,Financiamiento Fiscal,21243052.567,21243052567,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,INGRESO,5.1,2,Aporte Fiscal Directo,21187938.333,21187938333,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,INGRESO,5.2,2,Aporte Fiscal Indirecto,0.0,0,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,INGRESO,5.4,2,Recuperación de Préstamos por Crédito Fiscal,55114.234,55114234,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,INGRESO,6,1,Recuperación de Otros Préstamos,2918048.164,2918048164,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,INGRESO,6.1,2,"Préstamos Inciso Tercero, Artículo 70, Ley N° 18.591",2859039.62,2859039620,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,INGRESO,6.2,2,Otros Préstamos,59008.544,59008544,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,INGRESO,7,1,Otros Ingresos - Leyes Especiales,9756949.846,9756949846,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,INGRESO,8,1,Saldo Inicial de Caja,19578989.419,19578989419,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,GASTO,1,1,Gastos en Personal,76796949.539,76796949539,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,GASTO,1.1,2,Directivos,2370946.838,2370946838,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,GASTO,1.2,2,Académicos,25156115.537,25156115537,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,GASTO,1.3,2,No Académicos,33502450.647,33502450647,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,GASTO,1.4,2,Honorarios,13098139.281,13098139281,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,GASTO,1.5,2,Viáticos,961047.448,961047448,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,GASTO,1.6,2,Horas Extraordinarias,38235.148,38235148,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,GASTO,1.7,2,Jornales,0.0,0,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,GASTO,1.8,2,Aportes Patronales,1670014.64,1670014640,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,GASTO,2,1,Compra de Bienes y Servicios,20336107.906,20336107906,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,GASTO,2.1,2,Consumos Básicos,7002579.3,7002579300,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,GASTO,2.2,2,Material de Enseñanza,31900.029,31900029,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,GASTO,2.3,2,"Servicios de Impresión, Publicidad y Difusión",851572.363,851572363,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,GASTO,2.4,2,Arriendos de Inmuebles y Otros Arriendos,794662.567,794662567,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,GASTO,2.5,2,Gastos en Computación,171589.422,171589422,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,GASTO,2.6,2,Otros Servicios,11483804.225,11483804225,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,GASTO,3,1,Transferencias,13751717.277,13751717277,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,GASTO,3.1,2,Corporaciones de Televisión,22693.835,22693835,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,GASTO,3.2,2,Becas Estudiantiles,3353373.989,3353373989,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,GASTO,3.3,2,Fondos Centrales de Investigación,0.0,0,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,GASTO,3.4,2,Fondos Centrales de Extensión,0.0,0,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,GASTO,3.5,2,Otras Transferencias,10375649.453,10375649453,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,GASTO,3.5.1,3,Consejo de Rectores,20484.271,20484271,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,GASTO,3.5.2,3,Centros de Alumnos,750813.783,750813783,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,GASTO,3.5.3,3,Otros,9604351.399,9604351399,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,GASTO,4,1,Inversión Real,2683121.013,2683121013,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,GASTO,4.1,2,Maquinarias y Equipos,2089369.821,2089369821,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,GASTO,4.2,2,Vehículos,0.0,0,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,GASTO,4.3,2,Terrenos y Edificios,0.0,0,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,GASTO,4.4,2,Proyectos de Inversión,593751.192,593751192,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,GASTO,4.5,2,Operaciones de Leasing,0.0,0,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,GASTO,5,1,Inversión Financiera,2107074.349,2107074349,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,GASTO,5.1,2,Préstamos Estudiantiles,2107074.349,2107074349,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,GASTO,5.1.1,3,"Préstamos Inciso Tercero, Artículo 70, Ley N° 18.591",2107074.349,2107074349,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,GASTO,5.1.2,3,Otros Préstamos,0.0,0,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,GASTO,5.2,2,Compra de Títulos y Valores,0.0,0,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,GASTO,6,1,Servicio de la Deuda,2314969.21,2314969210,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,GASTO,6.1,2,Interna,2314969.21,2314969210,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,GASTO,6.2,2,Externa,0.0,0,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,GASTO,6.3,2,Proveedores,0.0,0,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,GASTO,7,1,Compromisos Pendientes,7072335.408,7072335408,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2025,GASTO,8,1,Saldo Final de Caja,7835627.001,7835627001,$,AJUSTE,Decreto N°001/2026 UFRO (Ajuste N°2 Presupuesto 2025),DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf
+UFRO,2026,INGRESO,1,1,Ingresos de Operación,31634971.763,31634971763,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,INGRESO,1.1,2,Venta de Bienes y Servicios,11005891.639,11005891639,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,INGRESO,1.2,2,Renta de Inversiones,0.0,0,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,INGRESO,1.3,2,Aranceles de Matrícula,20629080.124,20629080124,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,INGRESO,1.3.1,3,Derechos Básicos de Matrícula,374507.208,374507208,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,INGRESO,1.3.2,3,Aranceles por Pago Directo,14526590.321,14526590321,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,INGRESO,1.3.3,3,Aranceles de Postgrado,5727982.595,5727982595,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,INGRESO,2,1,Venta de Activos,0.0,0,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,INGRESO,2.1,2,Activos Físicos,0.0,0,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,INGRESO,2.2,2,Activos Financieros,0.0,0,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,INGRESO,3,1,Transferencias,57286033.724,57286033724,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,INGRESO,3.1,2,Del Sector Privado,101508.96,101508960,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,INGRESO,3.2,2,De Organismos del Sector Público y Entidades Públicas,57184524.764,57184524764,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,INGRESO,4,1,Endeudamiento,11826619.554,11826619554,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,INGRESO,4.1,2,Interno,11826619.554,11826619554,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,INGRESO,4.2,2,Externo,0.0,0,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,INGRESO,4.3,2,Proveedores,0.0,0,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,INGRESO,5,1,Financiamiento Fiscal,21345108.886,21345108886,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,INGRESO,5.1,2,Aporte Fiscal Directo,21283740.0,21283740000,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,INGRESO,5.2,2,Aporte Fiscal Indirecto,0.0,0,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,INGRESO,5.4,2,Recuperación de Préstamos por Crédito Fiscal,61368.886,61368886,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,INGRESO,6,1,Recuperación de Otros Préstamos,3112518.095,3112518095,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,INGRESO,6.1,2,"Préstamos Inciso Tercero, Artículo 70, Ley N° 18.591",3068751.383,3068751383,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,INGRESO,6.2,2,Otros Préstamos,43766.712,43766712,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,INGRESO,7,1,Otros Ingresos - Leyes Especiales,10156821.796,10156821796,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,INGRESO,8,1,Saldo Inicial de Caja,22394507.045,22394507045,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,GASTO,1,1,Gastos en Personal,83760741.795,83760741795,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,GASTO,1.1,2,Directivos,2374757.384,2374757384,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,GASTO,1.2,2,Académicos,26177957.845,26177957845,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,GASTO,1.3,2,No Académicos,33870824.317,33870824317,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,GASTO,1.4,2,Honorarios,18614336.929,18614336929,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,GASTO,1.5,2,Viáticos,935040.451,935040451,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,GASTO,1.6,2,Horas Extraordinarias,30102.858,30102858,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,GASTO,1.7,2,Jornales,0.0,0,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,GASTO,1.8,2,Aportes Patronales,1757722.011,1757722011,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,GASTO,2,1,Compra de Bienes y Servicios,22423460.984,22423460984,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,GASTO,2.1,2,Consumos Básicos,7846132.442,7846132442,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,GASTO,2.2,2,Material de Enseñanza,21770.878,21770878,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,GASTO,2.3,2,"Servicios de Impresión, Publicidad y Difusión",1396587.417,1396587417,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,GASTO,2.4,2,Arriendos de Inmuebles y Otros Arriendos,805246.362,805246362,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,GASTO,2.5,2,Gastos en Computación,173465.917,173465917,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,GASTO,2.6,2,Otros Servicios,12180257.968,12180257968,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,GASTO,3,1,Transferencias,14733577.355,14733577355,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,GASTO,3.1,2,Corporaciones de Televisión,23601.588,23601588,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,GASTO,3.2,2,Becas Estudiantiles,3951876.358,3951876358,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,GASTO,3.3,2,Fondos Centrales de Investigación,0.0,0,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,GASTO,3.4,2,Fondos Centrales de Extensión,0.0,0,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,GASTO,3.5,2,Otras Transferencias,10758099.409,10758099409,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,GASTO,3.5.1,3,Consejo de Rectores,21303.642,21303642,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,GASTO,3.5.2,3,Centros de Alumnos,744041.186,744041186,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,GASTO,3.5.3,3,Otros,9992754.581,9992754581,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,GASTO,4,1,Inversión Real,3807741.435,3807741435,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,GASTO,4.1,2,Maquinarias y Equipos,2286361.591,2286361591,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,GASTO,4.2,2,Vehículos,0.0,0,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,GASTO,4.3,2,Terrenos y Edificios,0.0,0,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,GASTO,4.4,2,Proyectos de Inversión,1521379.844,1521379844,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,GASTO,4.5,2,Operaciones de Leasing,0.0,0,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,GASTO,5,1,Inversión Financiera,2111225.462,2111225462,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,GASTO,5.1,2,Préstamos Estudiantiles,2111225.462,2111225462,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,GASTO,5.1.1,3,"Préstamos Inciso Tercero, Artículo 70, Ley N° 18.591",2111225.462,2111225462,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,GASTO,5.1.2,3,Otros Préstamos,0.0,0,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,GASTO,5.2,2,Compra de Títulos y Valores,0.0,0,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,GASTO,6,1,Servicio de la Deuda,15691359.89,15691359890,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,GASTO,6.1,2,Interna,15691359.89,15691359890,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,GASTO,6.2,2,Externa,0.0,0,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,GASTO,6.3,2,Proveedores,0.0,0,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,GASTO,7,1,Compromisos Pendientes,8254692.149,8254692149,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf
+UFRO,2026,GASTO,8,1,Saldo Final de Caja,6973781.793,6973781793,$,INICIAL,Decreto N°002/2026 UFRO (Presupuesto 2026),DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf

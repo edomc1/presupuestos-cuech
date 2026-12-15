@@ -1,0 +1,71 @@
+﻿sigla,anio,tipo,codigo_item,nivel,concepto,monto_miles_pesos,monto_original,unidad_original,version_presupuesto,fuente,archivo_origen
+UA,2025,INGRESO,1,1,Ingresos de Operación,29277382.0,29277382000,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,INGRESO,1.1,2,Venta de Bienes y Servicios,1390000.0,1390000000,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,INGRESO,1.2,2,Renta de Inversiones,170000.0,170000000,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,INGRESO,1.3,2,Aranceles de Matrícula,27717382.0,27717382000,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,INGRESO,1.3.1,3,Derechos Básicos de Matrícula,1170000.0,1170000000,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,INGRESO,1.3.2,3,Aranceles por Pago Directo,26447382.0,26447382000,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,INGRESO,1.3.3,3,Aranceles de Postgrado,100000.0,100000000,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,INGRESO,2,1,Venta de Activos,100000.0,100000000,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,INGRESO,2.1,2,Activos Físicos,100000.0,100000000,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,INGRESO,2.2,2,Activos Financieros,0.0,0,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,INGRESO,3,1,Transferencias,20169201.0,20169201000,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,INGRESO,3.1,2,Del Sector Privado,4200000.0,4200000000,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,INGRESO,3.2,2,De Organismos del Sector Público y Entidades Públicas,15969201.0,15969201000,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,INGRESO,4,1,Endeudamiento,280000.0,280000000,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,INGRESO,4.1,2,Interno,0.0,0,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,INGRESO,4.2,2,Externo,0.0,0,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,INGRESO,4.3,2,Proveedores,280000.0,280000000,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,INGRESO,5,1,Financiamiento Fiscal,10700000.0,10700000000,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,INGRESO,5.1,2,Aporte Fiscal Directo,5000000.0,5000000000,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,INGRESO,5.2,2,Aporte Fiscal Indirecto,0.0,0,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,INGRESO,5.3,2,Pagarés Universitarios de la Tesorería General de la República,0.0,0,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,INGRESO,5.4,2,Recuperación de Préstamos por Crédito Fiscal,5700000.0,5700000000,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,INGRESO,6,1,Recuperación de Otros Préstamos,0.0,0,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,INGRESO,6.1,2,"Préstamos Inciso Tercero, Artículo 70, Ley N° 18.591",0.0,0,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,INGRESO,6.2,2,Otros Préstamos,0.0,0,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,INGRESO,7,1,Otros Ingresos - Leyes Especiales,2913721.0,2913721000,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,INGRESO,8,1,Saldo Inicial de Caja,6620058.0,6620058000,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,GASTO,1,1,Gastos en Personal,42595259.0,42595259000,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,GASTO,1.1,2,Directivos,2831314.0,2831314000,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,GASTO,1.2,2,Académicos,19029000.0,19029000000,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,GASTO,1.3,2,No Académicos,12606845.0,12606845000,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,GASTO,1.4,2,Honorarios,6970000.0,6970000000,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,GASTO,1.5,2,Viáticos,250000.0,250000000,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,GASTO,1.6,2,Horas Extraordinarias,120000.0,120000000,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,GASTO,1.7,2,Jornales,0.0,0,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,GASTO,1.8,2,Aportes Patronales,788100.0,788100000,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,GASTO,2,1,Compra de Bienes y Servicios,11221400.0,11221400000,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,GASTO,2.1,2,Consumos Básicos,1232000.0,1232000000,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,GASTO,2.2,2,Material de Enseñanza,800000.0,800000000,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,GASTO,2.3,2,"Servicios de Impresión, Publicidad y Difusión",369000.0,369000000,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,GASTO,2.4,2,Arriendos de Inmuebles y Otros Arriendos,631000.0,631000000,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,GASTO,2.5,2,Gastos en Computación,164000.0,164000000,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,GASTO,2.6,2,Otros Servicios,8025400.0,8025400000,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,GASTO,3,1,Transferencias,1941000.0,1941000000,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,GASTO,3.1,2,Corporaciones de Televisión,0.0,0,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,GASTO,3.2,2,Becas Estudiantiles,476000.0,476000000,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,GASTO,3.3,2,Fondos Centrales de Investigación,52000.0,52000000,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,GASTO,3.4,2,Fondos Centrales de Extensión,0.0,0,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,GASTO,3.5,2,Otras Transferencias,1413000.0,1413000000,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,GASTO,3.5.1,3,Consejo de Rectores,0.0,0,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,GASTO,3.5.2,3,Centros de Alumnos,63000.0,63000000,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,GASTO,3.5.3,3,Otros,1350000.0,1350000000,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,GASTO,3.6,2,Cumplimiento Art. 113 Ley N° 18.768,0.0,0,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,GASTO,4,1,Inversión Real,6156000.0,6156000000,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,GASTO,4.1,2,Maquinarias y Equipos,1155000.0,1155000000,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,GASTO,4.2,2,Vehículos,25000.0,25000000,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,GASTO,4.3,2,Terrenos y Edificios,4450000.0,4450000000,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,GASTO,4.4,2,Proyectos de Inversión,526000.0,526000000,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,GASTO,4.5,2,Operaciones de Leasing,0.0,0,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,GASTO,5,1,Inversión Financiera,0.0,0,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,GASTO,5.1,2,Préstamos Estudiantiles,0.0,0,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,GASTO,5.1.1,3,"Préstamos Inciso Tercero, Artículo 70, Ley N° 18.591",0.0,0,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,GASTO,5.1.2,3,Otros Préstamos,0.0,0,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,GASTO,5.2,2,Compra de Títulos y Valores,0.0,0,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,GASTO,6,1,Servicio de la Deuda,2813061.0,2813061000,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,GASTO,6.1,2,Interna,2540120.0,2540120000,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,GASTO,6.2,2,Externa,0.0,0,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,GASTO,6.3,2,Proveedores,272941.0,272941000,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,GASTO,7,1,Compromisos Pendientes,5286000.0,5286000000,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf
+UA,2025,GASTO,8,1,Saldo Final de Caja,47642.0,47642000,$,INICIAL,Decreto N°02/2025 UA (Presupuesto 2025),Presupuesto UA 2025 DU 2-2025.pdf

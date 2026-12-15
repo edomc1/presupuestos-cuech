@@ -1,0 +1,71 @@
+﻿sigla,anio,tipo,codigo_item,nivel,concepto,monto_miles_pesos,monto_original,unidad_original,version_presupuesto,fuente,archivo_origen
+UNAP,2026,INGRESO,1,1,Ingresos de Operación,35471731.0,35471731,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,INGRESO,1.1,2,Venta de Bienes y Servicios,1180515.0,1180515,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,INGRESO,1.2,2,Renta de Inversiones,0.0,0,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,INGRESO,1.3,2,Aranceles de Matrícula,34291216.0,34291216,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,INGRESO,1.3.1,3,Derechos Básicos de Matrícula,2411750.0,2411750,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,INGRESO,1.3.2,3,Aranceles por Pago Directo,31879466.0,31879466,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,INGRESO,1.3.3,3,Aranceles de Postgrado,0.0,0,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,INGRESO,2,1,Venta de Activos,0.0,0,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,INGRESO,2.1,2,Activos Físicos,0.0,0,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,INGRESO,2.2,2,Activos Financieros,0.0,0,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,INGRESO,3,1,Transferencias,31991751.0,31991751,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,INGRESO,3.1,2,Del Sector Privado,0.0,0,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,INGRESO,3.2,2,De Organismos del Sector Público y Entidades Públicas,31991751.0,31991751,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,INGRESO,4,1,Endeudamiento,3295373.0,3295373,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,INGRESO,4.1,2,Interno,3295373.0,3295373,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,INGRESO,4.2,2,Externo,0.0,0,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,INGRESO,4.3,2,Proveedores,0.0,0,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,INGRESO,5,1,Financiamiento Fiscal,5746296.0,5746296,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,INGRESO,5.1,2,Aporte Fiscal Directo,4196296.0,4196296,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,INGRESO,5.2,2,Aporte Fiscal Indirecto,0.0,0,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,INGRESO,5.3,2,Pagarés Universitarios de la Tesorería General de la República,0.0,0,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,INGRESO,5.4,2,Recuperación de Préstamos por Crédito Fiscal,1550000.0,1550000,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,INGRESO,6,1,Recuperación de Otros Préstamos,0.0,0,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,INGRESO,6.1,2,"Préstamos Inciso Tercero, Artículo 70, Ley N° 18.591",0.0,0,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,INGRESO,6.2,2,Otros Préstamos,0.0,0,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,INGRESO,7,1,Otros Ingresos - Leyes Especiales,3221983.0,3221983,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,INGRESO,8,1,Saldo Inicial de Caja,7714073.0,7714073,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,GASTO,1,1,Gastos en Personal,33010945.0,33010945,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,GASTO,1.1,2,Directivos,1650883.0,1650883,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,GASTO,1.2,2,Académicos,11828939.0,11828939,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,GASTO,1.3,2,No Académicos,10330400.0,10330400,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,GASTO,1.4,2,Honorarios,4663262.0,4663262,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,GASTO,1.5,2,Viáticos,272992.0,272992,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,GASTO,1.6,2,Horas Extraordinarias,268268.0,268268,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,GASTO,1.7,2,Jornales,0.0,0,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,GASTO,1.8,2,Aportes Patronales,3996201.0,3996201,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,GASTO,2,1,Compra de Bienes y Servicios,11583167.0,11583167,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,GASTO,2.1,2,Consumos Básicos,969594.0,969594,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,GASTO,2.2,2,Material de Enseñanza,1364673.0,1364673,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,GASTO,2.3,2,"Servicios de Impresión, Publicidad y Difusión",543433.0,543433,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,GASTO,2.4,2,Arriendos de Inmuebles y Otros Arriendos,1024691.0,1024691,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,GASTO,2.5,2,Gastos en Computación,881965.0,881965,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,GASTO,2.6,2,Otros Servicios,6798811.0,6798811,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,GASTO,3,1,Transferencias,28583579.0,28583579,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,GASTO,3.1,2,Corporaciones de Televisión,0.0,0,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,GASTO,3.2,2,Becas Estudiantiles,28334885.0,28334885,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,GASTO,3.3,2,Fondos Centrales de Investigación,0.0,0,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,GASTO,3.4,2,Fondos Centrales de Extensión,0.0,0,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,GASTO,3.5,2,Otras Transferencias,248694.0,248694,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,GASTO,3.5.1,3,Consejo de Rectores,7079.0,7079,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,GASTO,3.5.2,3,Centros de Alumnos,108845.0,108845,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,GASTO,3.5.3,3,Otros,132770.0,132770,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,GASTO,3.6,2,Cumplimiento Art. 113 Ley N° 18.768,0.0,0,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,GASTO,4,1,Inversión Real,4300757.0,4300757,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,GASTO,4.1,2,Maquinarias y Equipos,3553442.0,3553442,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,GASTO,4.2,2,Vehículos,95000.0,95000,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,GASTO,4.3,2,Terrenos y Edificios,652315.0,652315,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,GASTO,4.4,2,Proyectos de Inversión,0.0,0,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,GASTO,4.5,2,Operaciones de Leasing,0.0,0,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,GASTO,5,1,Inversión Financiera,1550000.0,1550000,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,GASTO,5.1,2,Préstamos Estudiantiles,1550000.0,1550000,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,GASTO,5.1.1,3,"Préstamos Inciso Tercero, Artículo 70, Ley N° 18.591",1550000.0,1550000,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,GASTO,5.1.2,3,Otros Préstamos,0.0,0,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,GASTO,5.2,2,Compra de Títulos y Valores,0.0,0,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,GASTO,6,1,Servicio de la Deuda,2941136.0,2941136,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,GASTO,6.1,2,Interna,2941136.0,2941136,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,GASTO,6.2,2,Externa,0.0,0,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,GASTO,6.3,2,Proveedores,0.0,0,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,GASTO,7,1,Compromisos Pendientes,4422293.0,4422293,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf
+UNAP,2026,GASTO,8,1,Saldo Final de Caja,1049330.0,1049330,M$,INICIAL,Decreto Afecto N°23/2025 UNAP (Presupuesto Autorizado 2026),Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf

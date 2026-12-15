@@ -1,0 +1,45 @@
+archivo;sigla;anio_presupuesto;tipo_documento;acto;unidad;extraccion;usar;observacion
+decreto_17_2024.pdf;ULS;2025;INICIAL;Decreto 17/2024;M$;TEXTO;SI;Total validacion 72.435.405 m$
+decreto_7_2025.pdf;ULS;2026;INICIAL;Decreto 7/2025;M$;TEXTO;SI;Total validacion 80.285.001 m$
+Presupuesto2025.pdf;UCH;2025;INICIAL;Decreto Presupuesto 2025;M$;TEXTO;SI;
+Presupuesto2026 (1).pdf;UCH;2026;INICIAL;Decreto Presupuesto 2026;M$;TEXTO;SI;
+DECRETO 13-2024 PPTO 2025.pdf;USACH;2025;INICIAL;Decreto 13/2024;M$;TEXTO;SI;
+DECRETO 13-2024 PPTO 2025 (1).pdf;USACH;2025;DUPLICADO;Decreto 13/2024;M$;TEXTO;NO;Copia identica del anterior
+Decreto N° 26 de 2025 _Aprueba presupuesto de ingresos y gastos del año 2026 de la Universidad de Santiago de Chile_.PDF;USACH;2026;INICIAL;Decreto 26/2025;M$;TEXTO;SI;
+DECRETO_22_2024.pdf;UBB;2025;INICIAL;Decreto 22/2024;M$;TEXTO;SI;
+DU_16_Aprueba_Presupuesto_ano_2026.pdf;UBB;2026;INICIAL;DU 16/2025;M$;TEXTO_PARCIAL;SI;Primera pagina con fuente no legible
+DTO.-7-2024-PRESUPUESTO-UTEM-2025.pdf;UTEM;2025;INICIAL;Decreto 7/2024;M$;TEXTO;SI;
+DTO.-1-2026-UTEM-PRESUPUESTO-2026.pdf;UTEM;2026;INICIAL;Decreto 1/2026;M$;TEXTO;SI;
+DECRETO-23-DE-2025-UNIVERSIDAD-TECNOLOGICA-METROPOLITANA.pdf;UTEM;2025;MODIFICACION;Decreto 23/2025;M$;TEXTO_PARCIAL;OPCIONAL;Modificacion presupuesto 2025
+presupuesto_umce_2025.pdf;UMCE;2025;INICIAL;Res. Afecta 133/2024;M$;TEXTO;SI;
+Presupuesto-2026.pdf;UMCE;2026;INICIAL;Res. Afecta 137/2025;M$;TEXTO_PARCIAL;SI;Tablas sin numeros extraibles -> OCR
+DU-24-2025.pdf;UTALCA;2025;REFORMULACION;DU 24/2025;M$;TEXTO;SI;Reformulacion 2025 (falta formulacion inicial)
+DU-22-2025.pdf;UTALCA;2026;INICIAL;DU 22/2025;M$;TEXTO;SI;Total 160.502.944 m$
+ejecucion_ppto_30062026.pdf;UTALCA;2026;EJECUCION;Balance ejecucion al 30-06-2026;M$;TEXTO;NO;No es presupuesto aprobado
+DECRETO N1-2026 UFRO_ Ajuste N2 PRESUPUESTO AO 2025.pdf;UFRO;2025;AJUSTE;Decreto 1/2026 Ajuste N2;$;TEXTO;SI;Ajuste N2 2025 (falta presupuesto inicial)
+DECRETO N2-2026 UFRO_Aprueba Presupuesto Universitario para 2026.pdf;UFRO;2026;INICIAL;Decreto 2/2026;$;TEXTO;SI;
+DTO. 1-2025 ULA (1).pdf;ULAGOS;2025;INICIAL;Decreto 1/2025;$;TEXTO;SI;
+DECRETO 41-2026 ULAGOS modificación presupuestaria.pdf;ULAGOS;2026;MODIFICACION;Decreto 41/2026;$;TEXTO_PARCIAL;SI;Falta presupuesto inicial 2026 (D.A. CPO-2025-00015)
+modifica-presupuesto-2025-2.pdf;UV;2025;MODIFICACION;Decreto 69/2025 (2a modif.);$;TEXTO;SI;Falta inicial 2025 (Decreto 62/2024)
+modifica-presupuesto-2026-1.pdf;UV;2026;MODIFICACION;Decreto 47/2026 (1a modif.);$;TEXTO;SI;Falta inicial 2026 (Decreto 70/2025)
+Presupuesto UA 2025 DU 2-2025.pdf;UA;2025;INICIAL;Decreto 2/2025;$;OCR;SI;Total 70.060.362.000 $
+DECRETO 3 UA (1).pdf;UA;2026;INICIAL;Decreto 3/2026;$;OCR;SI;Total 64.399.624.000 $
+DRECRETO 48 APRUEBA PRESUPUESTO 2025.pdf;UDA;2025;INICIAL;Decreto 48/2024;M$;OCR;SI;
+DECRETO 24 PRESUPUESTO 2026.pdf;UDA;2026;INICIAL;Decreto 24/2025;M$;OCR;SI;
+Decreto TR N°24 Oficializa Presupuesto de Ingresos y Gastos 2025.pdf;UMAG;2025;INICIAL;Decreto T/R 24/2024;M$;OCR;SI;Total 57.811.000 m$
+Decreto TR N°59 Oficializa Presupuesto de Ingresos y Gastos 2026.pdf;UMAG;2026;INICIAL;Decreto T/R 59/2025;M$;TEXTO_PARCIAL;SI;
+Toma de razón Decreto.13.2024 Def.2024_Form 2025.pdf;UNAP;2025;INICIAL;Decreto 13/2024 (Def. 2024 / Aut. 2025);?;OCR;SI;
+Decreto.Afecto.No.23 Def 2025 Aut 2026 con toma razón.pdf;UNAP;2026;INICIAL;Decreto 23/2025 (Def. 2025 / Aut. 2026);?;OCR;SI;
+RES 12-2024.pdf;UOH;2025;INICIAL;Res. Afecta 12/2024;?;OCR;SI;
+RES 11-2025.pdf;UOH;2026;INICIAL;Res. Afecta 11/2025;?;OCR;SI;
+RES 10-2025.pdf;UOH;2025;MODIFICACION;Res. Afecta 10/2025;?;OCR;OPCIONAL;Modificacion presupuesto 2025
+CP-VAF-2026.pdf;UOH;2026;OTRO;Cuenta anual VAF 2025-2026;-;TEXTO;NO;No es presupuesto aprobado
+Res N°12-2024.pdf;UAYSEN;2025;INICIAL;Res. Univ. Afecta 12/2024;$;OCR;SI;Fuente PDF no legible
+202 (Res. Uni. Afecta N° 16-2026 Contraloria Regional Aysén - Aprueba presupuesto para el a.pdf;UAYSEN;2026;INICIAL;Res. Univ. Afecta 16/2025;$;OCR;SI;Total 32.666.946.724 $ (fuente no legible)
+dec16.2025.pdf;UTA;2025;AJUSTE;Decreto 16/2025 (1er ajuste);?;OCR;SI;Falta presupuesto inicial 2025 (Decreto 48/2024)
+presupuesto2026.pdf;UTA;2026;INICIAL;Decreto 34/2025;?;OCR;SI;
+ACFrOgAoRUdKkl_5B-GhqXyVjvV2xd9NJpbBUhWrGIUs7_eqPQfbw9u5iorzUVypRhkQGi_KgY4ucZ7egJai3DzbQ3kLvi23QuUMOxi97a2hmClQ4_dtZ1efyfL72Y9VOf-GmGThJPU7Ak8N8C8r.pdf;UPLA;2025;MODIFICACION;Decreto 009/2025;?;OCR;SI;Falta inicial 2025 (Decreto 010/2024)
+ACFrOgBD5SFyPsryimYm0wXtXkw0XYIpo8g_qxRPmw7oUAWvNarg8kgnACvlgiUtRwk7ETQS84ovD8j0HT7jER3AiAiyl0uEycRhODtSVQHYxykBuEYBZ6jGs7YR7SUdMVI6NeAe096EkMH195Ua.pdf;UPLA;2026;INICIAL;Decreto CAV 10/2025;?;OCR;SI;Incluye oficio Contraloria
+REX__126___2026__FIJA_VALORES_DE_ARANCELES_Y_MATRICULA_PARA_EL_A_O_2026__.pdf;USACH;2026;OTRO;REX 126/2026 aranceles;-;TEXTO;NO;Aranceles, no presupuesto
+(12) Ejecución PDF Diciembre 2025.pdf;UOH;2025;EJECUCION;Ejecucion acumulada dic-2025;$;TEXTO;NO;Ejecucion UOH (se usa Res. Afecta 10/2025)
+09_Educacion.pdf;CUECH;2027;LEY_PRESUPUESTO;Proyecto Ley Presupuestos 2027 Partida 09 Cap. 90;M$;AUDITADO;SI;Total Cap. 90 = 4.420.180.457 M$ (Prog. 01, 02 y 03)

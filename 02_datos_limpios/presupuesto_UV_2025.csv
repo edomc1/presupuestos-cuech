@@ -1,0 +1,71 @@
+﻿sigla,anio,tipo,codigo_item,nivel,concepto,monto_miles_pesos,monto_original,unidad_original,version_presupuesto,fuente,archivo_origen
+UV,2025,INGRESO,1,1,Ingresos de Operación,79346914.976,79346914976,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,INGRESO,1.1,2,Venta de Bienes y Servicios,3942000.0,3942000000,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,INGRESO,1.2,2,Renta de Inversiones,247200.0,247200000,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,INGRESO,1.3,2,Aranceles de Matrícula,75157714.976,75157714976,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,INGRESO,1.3.1,3,Derechos Básicos de Matrícula,1870000.0,1870000000,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,INGRESO,1.3.2,3,Aranceles por Pago Directo,66937714.976,66937714976,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,INGRESO,1.3.3,3,Aranceles de Postgrado,6350000.0,6350000000,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,INGRESO,2,1,Venta de Activos,1826855.905,1826855905,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,INGRESO,2.1,2,Activos Físicos,20000.0,20000000,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,INGRESO,2.2,2,Activos Financieros,1806855.905,1806855905,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,INGRESO,3,1,Transferencias,20438722.882,20438722882,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,INGRESO,3.1,2,Del Sector Privado,3431964.165,3431964165,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,INGRESO,3.2,2,De Organismos del Sector Público y Entidades Públicas,17006758.717,17006758717,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,INGRESO,4,1,Endeudamiento,12200000.0,12200000000,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,INGRESO,4.1,2,Interno,3000000.0,3000000000,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,INGRESO,4.2,2,Externo,0.0,0,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,INGRESO,4.3,2,Proveedores,9200000.0,9200000000,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,INGRESO,5,1,Financiamiento Fiscal,5402673.0,5402673000,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,INGRESO,5.1,2,Aporte Fiscal Directo,5402673.0,5402673000,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,INGRESO,5.2,2,Aporte Fiscal Indirecto,0.0,0,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,INGRESO,5.3,2,Pagarés Universitarios de la Tesorería General de la República,0.0,0,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,INGRESO,5.4,2,Recuperación de Préstamos por Crédito Fiscal,0.0,0,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,INGRESO,6,1,Recuperación de Otros Préstamos,100000.0,100000000,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,INGRESO,6.1,2,"Préstamos Inciso Tercero, Artículo 70, Ley N° 18.591",0.0,0,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,INGRESO,6.2,2,Otros Préstamos,100000.0,100000000,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,INGRESO,7,1,Otros Ingresos - Leyes Especiales,2847000.0,2847000000,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,INGRESO,8,1,Saldo Inicial de Caja,20727555.193,20727555193,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,GASTO,1,1,Gastos en Personal,77928077.99,77928077990,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,GASTO,1.1,2,Directivos,6076673.54,6076673540,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,GASTO,1.2,2,Académicos,32950346.663,32950346663,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,GASTO,1.3,2,No Académicos,25462989.687,25462989687,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,GASTO,1.4,2,Honorarios,9704156.52,9704156520,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,GASTO,1.5,2,Viáticos,441000.0,441000000,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,GASTO,1.6,2,Horas Extraordinarias,31821.74,31821740,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,GASTO,1.7,2,Jornales,0.0,0,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,GASTO,1.8,2,Aportes Patronales,3261089.84,3261089840,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,GASTO,2,1,Compra de Bienes y Servicios,22316970.157,22316970157,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,GASTO,2.1,2,Consumos Básicos,1820000.0,1820000000,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,GASTO,2.2,2,Material de Enseñanza,2896502.97,2896502970,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,GASTO,2.3,2,"Servicios de Impresión, Publicidad y Difusión",1047016.433,1047016433,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,GASTO,2.4,2,Arriendos de Inmuebles y Otros Arriendos,3565622.783,3565622783,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,GASTO,2.5,2,Gastos en Computación,4539987.395,4539987395,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,GASTO,2.6,2,Otros Servicios,8447840.576,8447840576,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,GASTO,3,1,Transferencias,9479066.358,9479066358,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,GASTO,3.1,2,Corporaciones de Televisión,0.0,0,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,GASTO,3.2,2,Becas Estudiantiles,1100000.0,1100000000,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,GASTO,3.3,2,Fondos Centrales de Investigación,0.0,0,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,GASTO,3.4,2,Fondos Centrales de Extensión,0.0,0,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,GASTO,3.5,2,Otras Transferencias,8379066.358,8379066358,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,GASTO,3.5.1,3,Consejo de Rectores,35000.0,35000000,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,GASTO,3.5.2,3,Centros de Alumnos,63710.0,63710000,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,GASTO,3.5.3,3,Otros,8280356.358,8280356358,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,GASTO,3.6,2,Cumplimiento Art. 113 Ley N° 18.768,0.0,0,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,GASTO,4,1,Inversión Real,6373580.307,6373580307,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,GASTO,4.1,2,Maquinarias y Equipos,3654469.974,3654469974,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,GASTO,4.2,2,Vehículos,0.0,0,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,GASTO,4.3,2,Terrenos y Edificios,180000.0,180000000,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,GASTO,4.4,2,Proyectos de Inversión,0.0,0,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,GASTO,4.5,2,Operaciones de Leasing,2539110.333,2539110333,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,GASTO,5,1,Inversión Financiera,141042.0,141042000,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,GASTO,5.1,2,Préstamos Estudiantiles,0.0,0,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,GASTO,5.1.1,3,"Préstamos Inciso Tercero, Artículo 70, Ley N° 18.591",0.0,0,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,GASTO,5.1.2,3,Otros Préstamos,0.0,0,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,GASTO,5.2,2,Compra de Títulos y Valores,141042.0,141042000,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,GASTO,6,1,Servicio de la Deuda,13291077.284,13291077284,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,GASTO,6.1,2,Interna,7071064.0,7071064000,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,GASTO,6.2,2,Externa,0.0,0,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,GASTO,6.3,2,Proveedores,6220013.284,6220013284,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,GASTO,7,1,Compromisos Pendientes,0.0,0,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
+UV,2025,GASTO,8,1,Saldo Final de Caja,13359907.86,13359907860,$,MODIFICADO,Decreto N°69/2025 UV (2ª Modificación Presupuesto 2025),modifica-presupuesto-2025-2.pdf
