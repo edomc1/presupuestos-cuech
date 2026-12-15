@@ -427,11 +427,12 @@ with tab1:
             orientation="h",
             color="color",
             color_discrete_map={"Aumento": "#1E8449", "Disminución": "#C0392B"},
-            text=df_var.apply(lambda r: f"{fmt_pct(r[col_var_pct])}  ({fmt_miles(r[col_tot_26])} M$)", axis=1),
+            text=df_var[col_var_pct].map(lambda v: fmt_pct(v)),
             custom_data=["nombre", col_tot_25, col_tot_26, "diff_m", "version_2025", "version_2026"],
         )
         fig_var.update_traces(
             textposition="outside",
+            textfont=dict(size=11),
             cliponaxis=False,
             hovertemplate=(
                 "<b>%{y} — %{customdata[0]}</b><br>"
@@ -444,15 +445,20 @@ with tab1:
         min_v = float(df_var[col_var_pct].min()) if not df_var.empty else -10.0
         max_v = float(df_var[col_var_pct].max()) if not df_var.empty else 10.0
         fig_var.update_layout(
-            height=560,
+            height=540,
             separators=",.",
-            margin=dict(l=10, r=135, t=10, b=20),
-            xaxis_title="Variación % (2025 → 2026) · Etiqueta muestra monto 2026 en M$",
+            margin=dict(l=15, r=65, t=15, b=25),
+            xaxis_title="Variación % (2025 → 2026)",
             yaxis_title="",
             showlegend=False,
-            xaxis=dict(zeroline=False, range=[min(min_v * 1.45, -5), max(max_v * 1.55, 10)]),
+            xaxis=dict(
+                zeroline=False,
+                tickangle=0,
+                ticksuffix="%",
+                range=[min(min_v * 1.42 - 5, -10), max(max_v * 1.35 + 5, 10)],
+            ),
         )
-        st.plotly_chart(fig_var)
+        st.plotly_chart(fig_var, config={"displayModeBar": False})
 
     with c_der:
         st.subheader("Comparativo 2025 vs. 2026 por componente (montos completos en M$)")
@@ -510,13 +516,14 @@ with tab1:
         fig_cmp.update_layout(
             height=495,
             separators=",.",
-            margin=dict(l=10, r=10, t=25, b=20),
+            margin=dict(l=10, r=10, t=25, b=45),
             xaxis_title="",
+            xaxis=dict(type="category", tickmode="linear", tickangle=-45),
             yaxis_title="Miles de pesos (M$)",
             yaxis=dict(tickformat=",.0f", range=[0, max_y * (1.28 if mostrar_etq_cmp else 1.1)]),
             legend=dict(orientation="h", yanchor="bottom", y=1.02, xanchor="right", x=1, title=""),
         )
-        st.plotly_chart(fig_cmp)
+        st.plotly_chart(fig_cmp, config={"displayModeBar": False})
 
     # Tabla resumen completa de montos 2025 vs 2026 por universidad (visible directamente)
     st.markdown(f"#### Tabla completa de montos 2025 vs. 2026 ({len(comp_f)} universidades · cifras exactas en M$)")
@@ -589,7 +596,7 @@ with tab1:
     df_est_anio = df_est[df_est["anio"] == anio_comp].copy()
     paleta = COLORES_GASTO if lado_comp.startswith("Gastos") else COLORES_INGRESO
 
-    g_izq, g_der = st.columns([1.35, 1.0])
+    g_izq, g_der = st.columns([1.45, 0.95])
     with g_izq:
         # Barras apiladas al 100% por universidad
         tot_u = df_est_anio.groupby("sigla")["monto_miles_pesos"].transform("sum")
@@ -609,76 +616,100 @@ with tab1:
             hovertemplate="<b>%{x}</b> — %{fullData.name}<br>Participación: %{y:.1f}%<br>Monto: %{customdata[0]:,.0f} M$<extra></extra>"
         )
         fig_stack.update_layout(
-            height=430,
+            height=450,
             barmode="stack",
-            margin=dict(l=10, r=10, t=10, b=20),
+            separators=",.",
+            margin=dict(l=10, r=10, t=15, b=95),
             xaxis_title="",
+            xaxis=dict(type="category", tickmode="linear", tickangle=-45),
             yaxis_title="Participación (%)",
             yaxis=dict(range=[0, 100]),
-            legend=dict(orientation="h", yanchor="top", y=-0.16, xanchor="center", x=0.5, title=""),
+            legend=dict(orientation="h", yanchor="top", y=-0.24, xanchor="center", x=0.5, title=""),
         )
-        st.plotly_chart(fig_stack)
+        st.plotly_chart(fig_stack, config={"displayModeBar": False})
+
+    # Resumen consolidado por grupo con variación 2025 vs 2026
+    res_grp = (
+        df_est.pivot_table(
+            index=["codigo_grupo", "denominacion"],
+            columns="anio",
+            values="monto_miles_pesos",
+            aggfunc="sum",
+            fill_value=0.0,
+        )
+        .reset_index()
+    )
+    for y in (2025, 2026):
+        if y not in res_grp.columns:
+            res_grp[y] = 0.0
+    res_grp["Diferencia (M$)"] = res_grp[2026] - res_grp[2025]
+    res_grp["Var %"] = np.where(res_grp[2025] > 0, (res_grp[2026] - res_grp[2025]) / res_grp[2025] * 100.0, np.nan)
+    tot_sel_y = res_grp[anio_comp].sum()
+    res_grp["Peso %"] = np.where(tot_sel_y > 0, res_grp[anio_comp] / tot_sel_y * 100.0, 0.0)
 
     with g_der:
-        # Resumen consolidado por grupo con variación 2025 vs 2026
-        res_grp = (
-            df_est.pivot_table(
-                index=["codigo_grupo", "denominacion"],
-                columns="anio",
-                values="monto_miles_pesos",
-                aggfunc="sum",
-                fill_value=0.0,
-            )
-            .reset_index()
-        )
-        for y in (2025, 2026):
-            if y not in res_grp.columns:
-                res_grp[y] = 0.0
-        res_grp["Var %"] = np.where(res_grp[2025] > 0, (res_grp[2026] - res_grp[2025]) / res_grp[2025] * 100.0, np.nan)
-        tot_sel_y = res_grp[anio_comp].sum()
-        res_grp["Peso %"] = np.where(tot_sel_y > 0, res_grp[anio_comp] / tot_sel_y * 100.0, 0.0)
-
         fig_donut = px.pie(
             res_grp[res_grp[anio_comp] > 0],
             names="denominacion",
             values=anio_comp,
-            hole=0.52,
+            hole=0.60,
             color="denominacion",
             color_discrete_map=paleta,
         )
         fig_donut.update_traces(
             textposition="inside",
             textinfo="percent",
+            insidetextorientation="horizontal",
             hovertemplate="<b>%{label}</b><br>Monto: %{value:,.0f} M$ (%{percent})<extra></extra>",
         )
         fig_donut.update_layout(
-            height=265,
+            height=450,
             separators=",.",
-            margin=dict(l=5, r=5, t=5, b=5),
+            uniformtext_minsize=10,
+            uniformtext_mode="hide",
+            margin=dict(l=10, r=10, t=15, b=20),
             showlegend=False,
             annotations=[
                 dict(
-                    text=f"<b>{anio_comp}</b><br>{fmt_miles(tot_sel_y)} M$",
-                    x=0.5, y=0.5, font_size=11, showarrow=False,
+                    text=f"<b>{anio_comp}</b><br>{fmt_miles(tot_sel_y)}<br>M$",
+                    x=0.5, y=0.5, font_size=12, showarrow=False,
                 )
             ],
         )
-        st.plotly_chart(fig_donut)
+        st.plotly_chart(fig_donut, config={"displayModeBar": False})
 
-        tbl_res = res_grp[["codigo_grupo", "denominacion", 2025, 2026, "Var %", "Peso %"]].copy()
-        tbl_res.columns = ["Cód.", "Grupo D.S. 180", "2025 (M$)", "2026 (M$)", "Var. %", f"Peso {anio_comp}"]
-        st.dataframe(
-            tbl_res.style.format(
-                {
-                    "2025 (M$)": lambda v: fmt_miles(v),
-                    "2026 (M$)": lambda v: fmt_miles(v),
-                    "Var. %": lambda v: fmt_pct(v),
-                    f"Peso {anio_comp}": lambda v: fmt_pct(v, False),
-                }
-            ),
-            hide_index=True,
-            height=320,
-        )
+    # Tabla D.S. 180 a ancho completo debajo de ambos gráficos (sin recortes horizontales)
+    tbl_res = res_grp[["codigo_grupo", "denominacion", 2025, 2026, "Diferencia (M$)", "Var %", "Peso %"]].copy()
+    tbl_res.columns = ["Cód.", "Grupo D.S. 180", "2025 (M$)", "2026 (M$)", "Diferencia (M$)", "Var. %", f"Peso {anio_comp}"]
+    t_res_25 = tbl_res["2025 (M$)"].sum()
+    t_res_26 = tbl_res["2026 (M$)"].sum()
+    fila_tot_res = pd.DataFrame(
+        [
+            {
+                "Cód.": "—",
+                "Grupo D.S. 180": "TOTAL CONSOLIDADO",
+                "2025 (M$)": t_res_25,
+                "2026 (M$)": t_res_26,
+                "Diferencia (M$)": t_res_26 - t_res_25,
+                "Var. %": ((t_res_26 - t_res_25) / t_res_25 * 100.0) if t_res_25 > 0 else 0.0,
+                f"Peso {anio_comp}": 100.0,
+            }
+        ]
+    )
+    tbl_res_full = pd.concat([tbl_res, fila_tot_res], ignore_index=True)
+    st.dataframe(
+        tbl_res_full.style.format(
+            {
+                "2025 (M$)": lambda v: fmt_miles(v),
+                "2026 (M$)": lambda v: fmt_miles(v),
+                "Diferencia (M$)": lambda v: fmt_miles(v),
+                "Var. %": lambda v: fmt_pct(v),
+                f"Peso {anio_comp}": lambda v: fmt_pct(v, False),
+            }
+        ),
+        hide_index=True,
+        height=355,
+    )
 
 # =========================================================================
 # TAB 2: COMPARATIVA ENTRE UNIVERSIDADES (1 A 18 — BENCHMARKING)
@@ -800,7 +831,7 @@ with tab2:
 
         # Drill-down Nivel 2 por grupo D.S. 180 (adaptado para 1 a 18 universidades)
         st.markdown("#### Desglose comparativo por ítem (Nivel 2 D.S. 180)")
-        d1, d2, d3, d4 = st.columns([0.9, 1.6, 0.9, 1.2])
+        d1, d2, d3, d4 = st.columns([1.15, 1.85, 0.9, 1.2])
         with d1:
             dd_tipo = st.radio("Naturaleza", ["GASTO", "INGRESO"], horizontal=True, key="dd_tipo")
         grupos_disp = (
@@ -873,15 +904,16 @@ with tab2:
                 )
 
             fig_dd.update_layout(
-                height=440,
+                height=500,
                 separators=",.",
-                margin=dict(l=10, r=10, t=15, b=20),
+                margin=dict(l=10, r=10, t=20, b=115),
                 xaxis_title="",
+                xaxis=dict(type="category", tickmode="linear", tickangle=-45),
                 yaxis_title=y_title,
                 yaxis=dict(tickformat=",.0f" if dd_modo == "Montos (M$)" else ".1f"),
-                legend=dict(orientation="h", yanchor="top", y=-0.18, xanchor="center", x=0.5, title=""),
+                legend=dict(orientation="h", yanchor="top", y=-0.28, xanchor="center", x=0.5, title=""),
             )
-            st.plotly_chart(fig_dd)
+            st.plotly_chart(fig_dd, config={"displayModeBar": False})
 
             # Matriz exacta Nivel 2 (Universidades x Ítems en M$)
             matriz_n2 = dd_sub.pivot_table(
@@ -930,16 +962,36 @@ with tab2:
     )
     prom_pers = comp_f["personal_2026"].sum() / comp_f["gastos_2026"].sum() * 100.0
     prom_inv = comp_f["inv_real_2026"].sum() / comp_f["gastos_2026"].sum() * 100.0
-    fig_scat.add_vline(x=prom_pers, line_dash="dash", line_color="#64748B", annotation_text=f"Prom. CUECH Personal: {prom_pers:.1f}%")
-    fig_scat.add_hline(y=prom_inv, line_dash="dash", line_color="#64748B", annotation_text=f"Prom. CUECH Inv. Real: {prom_inv:.1f}%")
+    fig_scat.add_vline(
+        x=prom_pers,
+        line_dash="dash",
+        line_color="#94A3B8",
+        annotation_text=f"Prom. Personal: {prom_pers:.1f}%",
+        annotation_position="top right",
+        annotation_font_size=11,
+    )
+    fig_scat.add_hline(
+        y=prom_inv,
+        line_dash="dash",
+        line_color="#94A3B8",
+        annotation_text=f"Prom. Inv. Real: {prom_inv:.1f}%",
+        annotation_position="bottom right",
+        annotation_font_size=11,
+    )
+    max_y_sc = float(comp_f["pct_inv_real_2026"].max()) if not comp_f.empty else 30.0
+    min_x_sc = float(comp_f["pct_personal_2026"].min()) if not comp_f.empty else 20.0
+    max_x_sc = float(comp_f["pct_personal_2026"].max()) if not comp_f.empty else 70.0
     fig_scat.update_layout(
-        height=470,
-        margin=dict(l=10, r=10, t=15, b=20),
+        height=520,
+        separators=",.",
+        margin=dict(l=10, r=20, t=20, b=20),
         xaxis_title="Gasto en Personal (% del Presupuesto 2026)",
         yaxis_title="Inversión Real (% del Presupuesto 2026)",
+        xaxis=dict(range=[max(0, min_x_sc - 5), max_x_sc + 7]),
+        yaxis=dict(range=[-1.5, max_y_sc * 1.18 + 2]),
         coloraxis_colorbar_title="Var. 25→26 (%)",
     )
-    st.plotly_chart(fig_scat)
+    st.plotly_chart(fig_scat, config={"displayModeBar": False})
 
 # =========================================================================
 # TAB 3: PROYECCIÓN 2027 Y CONTRASTE PARTIDA 09 (LEY DE PRESUPUESTOS 2027)
@@ -961,13 +1013,13 @@ with tab3:
     if metodo_proy.startswith("Tendencia"):
         with p_col2:
             amortiguar = st.checkbox(
-                "Amortiguar variaciones extremas (tope ±%)",
+                "Amortiguar extremos (tope ±%)",
                 value=True,
                 help="Evita proyectar caídas o saltos extraordinarios (ej. por saldo de caja o modificaciones 2025) más allá del techo seleccionado.",
             )
-            tope_var = st.slider("Tope máximo de variación anual (±%)", 5.0, 30.0, 12.0, 1.0, disabled=not amortiguar)
+            tope_var = st.slider("Tope variación anual (±%)", 5.0, 30.0, 12.0, 1.0, disabled=not amortiguar)
         with p_col3:
-            spread_esc = st.slider("Amplitud Conservador / Optimista (± pp)", 1.0, 6.0, 2.5, 0.5)
+            spread_esc = st.slider("Amplitud escenarios (± pp)", 1.0, 6.0, 2.5, 0.5)
 
         proy = comp_f[["sigla", "nombre", "gastos_2025", "gastos_2026", "var_pct_gastos", "version_2025", "version_2026"]].copy()
         tasa_base = proy["var_pct_gastos"].fillna(0.0)
@@ -1004,11 +1056,12 @@ with tab3:
     pk3.metric("2027 Base", f"{fmt_miles(s27_b)} M$", f"{fmt_pct((s27_b - s26)/s26*100 if s26 else 0)} vs 2026")
     pk4.metric("2027 Optimista", f"{fmt_miles(s27_o)} M$", f"{fmt_pct((s27_o - s26)/s26*100 if s26 else 0)} vs 2026")
 
-    ch_izq, ch_der = st.columns([1.0, 1.35])
+    ch_izq, ch_der = st.columns([1.05, 1.35])
     with ch_izq:
+        st.markdown("#### Trayectoria consolidada selección CUECH")
         df_tray = pd.DataFrame(
             {
-                "Escenario": ["2025 Real", "2026 Real", "2027 Conservador", "2027 Base", "2027 Optimista"],
+                "Escenario": ["2025 Real", "2026 Real", "2027 Cons.", "2027 Base", "2027 Opt."],
                 "Monto_M": [s25, s26, s27_c, s27_b, s27_o],
                 "Color": ["#94A3B8", "#0F4C81", "#D97706", "#1D6FA5", "#1E8449"],
             }
@@ -1018,22 +1071,25 @@ with tab3:
                 x=df_tray["Escenario"],
                 y=df_tray["Monto_M"],
                 marker_color=df_tray["Color"],
-                text=[f"{fmt_miles(v)} M$" for v in df_tray["Monto_M"]],
+                text=[f"{fmt_miles(v)}" for v in df_tray["Monto_M"]],
                 textposition="outside",
+                textfont=dict(size=10),
+                cliponaxis=False,
                 hovertemplate="<b>%{x}</b><br>%{y:,.0f} M$<extra></extra>",
             )
         )
         fig_tray.update_layout(
-            title="Trayectoria consolidada selección CUECH",
-            height=390,
+            height=385,
             separators=",.",
-            margin=dict(l=10, r=10, t=40, b=20),
+            margin=dict(l=10, r=10, t=25, b=25),
+            xaxis=dict(tickangle=0),
             yaxis_title="Miles de pesos (M$)",
             yaxis=dict(tickformat=",.0f", range=[0, max(df_tray["Monto_M"]) * 1.18]),
         )
-        st.plotly_chart(fig_tray)
+        st.plotly_chart(fig_tray, config={"displayModeBar": False})
 
     with ch_der:
+        st.markdown("#### Proyección 2027 por universidad (Escenarios)")
         proy_ord = proy.sort_values("ppto_2027_base", ascending=False)
         fig_puni = go.Figure()
         fig_puni.add_trace(
@@ -1061,16 +1117,16 @@ with tab3:
             )
         )
         fig_puni.update_layout(
-            title="Proyección 2027 por universidad (Escenarios)",
             barmode="group",
-            height=390,
+            height=385,
             separators=",.",
-            margin=dict(l=10, r=10, t=40, b=20),
+            margin=dict(l=10, r=10, t=25, b=45),
+            xaxis=dict(type="category", tickmode="linear", tickangle=-45),
             yaxis_title="Miles de pesos (M$)",
             yaxis=dict(tickformat=",.0f"),
-            legend=dict(orientation="h", yanchor="bottom", y=1.01, xanchor="right", x=1),
+            legend=dict(orientation="h", yanchor="bottom", y=1.02, xanchor="right", x=1),
         )
-        st.plotly_chart(fig_puni)
+        st.plotly_chart(fig_puni, config={"displayModeBar": False})
 
     with st.expander("📋 Ver y descargar tabla detallada de proyección 2027 por universidad", expanded=False):
         tbl_proy = proy[
@@ -1133,77 +1189,86 @@ with tab3:
         afd_ues_26 = float(afd_ues.get(2026, 0.0))
 
         lk1, lk2, lk3, lk4 = st.columns(4)
-        lk1.metric("Total Subsecretaría Ed. Superior 2027", f"{fmt_miles(tot_cap90)} M$", "Cap. 90 (Prog. 01 + 02 + 03)")
-        lk2.metric("Prog. 02 — Transf. Directas CUECH", f"{fmt_miles(tot_p02_cuech)} M$", f"Sin CFT ni Deuda (Total P02: {fmt_mm(tot_p02)})")
+        lk1.metric("Subsecretaría Ed. Superior 2027", f"{fmt_miles(tot_cap90)} M$", "Cap. 90 (Prog. 01 + 02 + 03)")
+        lk2.metric("Prog. 02 — Directo CUECH", f"{fmt_miles(tot_p02_cuech)} M$", f"Total P02: {fmt_mm(tot_p02)}")
         lk3.metric(
             "AFD Estatales 2027 (24.03.196)",
             f"{fmt_miles(afd_ley27)} M$",
-            f"{fmt_pct((afd_ley27 - afd_ues_26)/afd_ues_26*100 if afd_ues_26 else 0)} vs 5.1 declarado 2026 ({fmt_mm(afd_ues_26)})",
+            f"{fmt_pct((afd_ley27 - afd_ues_26)/afd_ues_26*100 if afd_ues_26 else 0)} vs 5.1 Ues 2026",
         )
-        lk4.metric("Gratuidad Universidades 2027 (24.03.198)", f"{fmt_miles(grat_ley27)} M$", "Sistema total (estatales + privadas)")
+        lk4.metric("Gratuidad Ues 2027 (24.03.198)", f"{fmt_miles(grat_ley27)} M$", "Estatales + privadas")
 
-        l_izq, l_der = st.columns([1.2, 1.0])
-        with l_izq:
-            st.markdown("#### Desglose Programa 02 — Transferencias Directas a Universidades Estatales (2027)")
-            p02_plot = p02_cuech.sort_values("monto_miles_pesos", ascending=True).copy()
-            p02_plot["etiqueta"] = p02_plot["codigo_completo"] + " · " + p02_plot["denominacion"].str.slice(0, 48)
-            fig_p02 = px.bar(
-                p02_plot,
-                x="monto_miles_pesos",
-                y="etiqueta",
-                orientation="h",
-                color="subtitulo",
-                color_discrete_map={"24": "#0F4C81", "33": "#E76F51"},
-                labels={"subtitulo": "Subtítulo"},
-                text=p02_plot["monto_miles_pesos"].map(lambda v: f"{fmt_miles(v)} M$"),
-            )
-            fig_p02.update_traces(
-                textposition="outside",
-                cliponaxis=False,
-                hovertemplate="<b>%{y}</b><br>Proyecto Ley 2027: %{x:,.0f} M$<extra></extra>",
-            )
-            fig_p02.update_layout(
-                height=460,
-                separators=",.",
-                margin=dict(l=10, r=110, t=10, b=20),
-                xaxis_title="Miles de pesos (M$)",
-                xaxis=dict(tickformat=",.0f"),
-                yaxis_title="",
-                legend=dict(orientation="h", yanchor="bottom", y=1.02, xanchor="right", x=1),
-            )
-            st.plotly_chart(fig_p02)
+        # Gráfico Programa 02 a ancho completo (evita comprimir barras y solapar ejes)
+        st.markdown("#### Desglose Programa 02 — Transferencias Directas a Universidades Estatales (Ley 2027)")
+        p02_plot = p02_cuech.sort_values("monto_miles_pesos", ascending=True).copy()
+        p02_plot["etiqueta"] = p02_plot["codigo_completo"] + " · " + p02_plot["denominacion"].str.slice(0, 44)
+        p02_plot["tipo_gasto"] = p02_plot["subtitulo"].map({"24": "Subt. 24 · Corriente", "33": "Subt. 33 · Capital"})
+        max_p02 = float(p02_plot["monto_miles_pesos"].max()) if not p02_plot.empty else 1.0
+        fig_p02 = px.bar(
+            p02_plot,
+            x="monto_miles_pesos",
+            y="etiqueta",
+            orientation="h",
+            color="tipo_gasto",
+            color_discrete_map={"Subt. 24 · Corriente": "#0F4C81", "Subt. 33 · Capital": "#E76F51"},
+            text=p02_plot["monto_miles_pesos"].map(lambda v: f"{fmt_miles(v)} M$"),
+            custom_data=["denominacion"],
+        )
+        fig_p02.update_traces(
+            textposition="outside",
+            cliponaxis=False,
+            hovertemplate="<b>%{customdata[0]}</b><br>Proyecto Ley 2027: %{x:,.0f} M$<extra></extra>",
+        )
+        fig_p02.update_layout(
+            height=460,
+            separators=",.",
+            margin=dict(l=10, r=125, t=15, b=60),
+            xaxis_title="Miles de pesos (M$)",
+            xaxis=dict(tickformat=",.0f", tickangle=0, nticks=5, range=[0, max_p02 * 1.22]),
+            yaxis_title="",
+            legend=dict(orientation="h", yanchor="top", y=-0.16, xanchor="center", x=0.5, title=""),
+        )
+        st.plotly_chart(fig_p02, config={"displayModeBar": False})
 
-        with l_der:
-            st.markdown("#### Simulador editable de indicaciones — Ley 2027 (Partida 09)")
-            st.caption(
-                "Edite la columna **Indicación / Escenario 2027 (M$)** para contrastar modificaciones parlamentarias frente al Proyecto de Ley oficial y medir su cobertura sobre el presupuesto proyectado CUECH."
-            )
-            base_edit = ley_g[
-                ((ley_g["programa"] == "02") & (ley_g["nivel"] == 3) & (ley_g["aplica_cuech"] == 1))
-                | (ley_g["codigo_completo"].isin(["24.03.198", "24.03.200", "24.03.052", "24.03.802"]))
-            ][["programa", "codigo_completo", "denominacion", "monto_miles_pesos", "aplica_cuech"]].copy()
-            base_edit["escenario_usuario_m"] = base_edit["monto_miles_pesos"]
-            base_edit.columns = ["Prog.", "Código", "Asignación Ley 2027", "Proyecto Ley 2027 (M$)", "Directo CUECH", "Escenario / Indicación (M$)"]
+        # Simulador editable a ancho completo (todas las columnas visibles sin scroll horizontal)
+        st.markdown("#### Simulador editable de indicaciones — Ley 2027 (Partida 09 · Cap. 90)")
+        st.caption(
+            "Edite la última columna (**Escenario / Indicación M\\$**) para simular indicaciones parlamentarias frente al Proyecto de Ley oficial y medir su cobertura sobre el presupuesto proyectado CUECH."
+        )
+        base_edit = ley_g[
+            ((ley_g["programa"] == "02") & (ley_g["nivel"] == 3) & (ley_g["aplica_cuech"] == 1))
+            | (ley_g["codigo_completo"].isin(["24.03.198", "24.03.200", "24.03.052", "24.03.802"]))
+        ][["programa", "codigo_completo", "denominacion", "monto_miles_pesos", "aplica_cuech"]].copy()
+        base_edit["escenario_usuario_m"] = base_edit["monto_miles_pesos"]
+        base_edit.columns = ["Prog.", "Código", "Asignación Ley 2027", "Proyecto Ley 2027 (M$)", "Directo CUECH", "Escenario / Indicación (M$)"]
 
-            editado = st.data_editor(
-                base_edit,
-                hide_index=True,
-                disabled=["Prog.", "Código", "Asignación Ley 2027", "Proyecto Ley 2027 (M$)", "Directo CUECH"],
-                height=340,
-            )
+        editado = st.data_editor(
+            base_edit,
+            hide_index=True,
+            disabled=["Prog.", "Código", "Asignación Ley 2027", "Proyecto Ley 2027 (M$)", "Directo CUECH"],
+            column_config={
+                "Prog.": st.column_config.TextColumn(width="small"),
+                "Código": st.column_config.TextColumn(width="small"),
+                "Asignación Ley 2027": st.column_config.TextColumn(width="large"),
+                "Proyecto Ley 2027 (M$)": st.column_config.NumberColumn(format="%d", width="medium"),
+                "Directo CUECH": st.column_config.CheckboxColumn(width="small"),
+                "Escenario / Indicación (M$)": st.column_config.NumberColumn(format="%d", step=100000, width="medium"),
+            },
+            height=420,
+        )
 
-            # Resumen de contraste dinámico
-            dir_ley = editado[editado["Prog."] == "02"]["Proyecto Ley 2027 (M$)"].sum()
-            dir_usr = editado[editado["Prog."] == "02"]["Escenario / Indicación (M$)"].sum()
-            diff_dir = dir_usr - dir_ley
-            cobertura_base = (dir_usr / s27_b * 100.0) if s27_b > 0 else 0.0
+        # Resumen de contraste dinámico
+        dir_ley = editado[editado["Prog."] == "02"]["Proyecto Ley 2027 (M$)"].sum()
+        dir_usr = editado[editado["Prog."] == "02"]["Escenario / Indicación (M$)"].sum()
+        diff_dir = dir_usr - dir_ley
+        cobertura_base = (dir_usr / s27_b * 100.0) if s27_b > 0 else 0.0
 
-            st.info(
-                f"**Transferencias directas Prog. 02 (Escenario):** `{fmt_miles(dir_usr)} M$` "
-                f"(variación vs. Proyecto de Ley: `{fmt_miles(diff_dir)} M$`).  \n"
-                f"**Cobertura fiscal directa sobre Presupuesto 2027 Base de la selección:** **{fmt_pct(cobertura_base, False)}**  \n"
-                f"**Aporte Fiscal Directo (5.1) 18 Ues:** 2025 = `{fmt_miles(afd_ues_25)} M$` · 2026 = `{fmt_miles(afd_ues_26)} M$` · Ley 2027 (`24.03.196`) = `{fmt_miles(afd_ley27)} M$`"
-            )
+        st.info(
+            f"**Transferencias directas Prog. 02 (Escenario):** `{fmt_miles(dir_usr)} M$` "
+            f"(variación vs. Proyecto de Ley: `{fmt_miles(diff_dir)} M$`).  \n"
+            f"**Cobertura fiscal directa sobre Presupuesto 2027 Base de la selección:** **{fmt_pct(cobertura_base, False)}**  \n"
+            f"**Aporte Fiscal Directo (5.1) 18 Ues:** 2025 = `{fmt_miles(afd_ues_25)} M$` · 2026 = `{fmt_miles(afd_ues_26)} M$` · Ley 2027 (`24.03.196`) = `{fmt_miles(afd_ley27)} M$`"
+        )
     else:
         st.warning("No hay registros cargados en `ley_presupuesto_2027`.")
 
@@ -1275,7 +1340,7 @@ with tab4:
     dl1, dl2, dl3 = st.columns(3)
     with dl1:
         st.download_button(
-            "⬇️ Descargar vista filtrada (CSV Excel)",
+            "⬇️ Vista filtrada (CSV)",
             data=df_a_csv_excel(vista[cols_mostrar]),
             file_name="presupuesto_cuech_filtrado.csv",
             mime="text/csv",
@@ -1283,7 +1348,7 @@ with tab4:
         )
     with dl2:
         st.download_button(
-            "⬇️ Descargar matriz comparativa 2025–2026 (18 Ues)",
+            "⬇️ Comparativo 2025–2026 (CSV)",
             data=df_a_csv_excel(df_comp),
             file_name="comparativo_cuech_2025_2026.csv",
             mime="text/csv",
@@ -1291,7 +1356,7 @@ with tab4:
         )
     with dl3:
         st.download_button(
-            "⬇️ Descargar Partida 09 Cap. 90 (Ley 2027)",
+            "⬇️ Ley 2027 · Partida 09 (CSV)",
             data=df_a_csv_excel(df_ley),
             file_name="ley_presupuestos_2027_partida09_cap90.csv",
             mime="text/csv",
