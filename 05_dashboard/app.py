@@ -906,12 +906,12 @@ with tab2:
             fig_dd.update_layout(
                 height=500,
                 separators=",.",
-                margin=dict(l=10, r=10, t=20, b=115),
+                margin=dict(l=10, r=10, t=75, b=65),
                 xaxis_title="",
                 xaxis=dict(type="category", tickmode="linear", tickangle=-45),
                 yaxis_title=y_title,
                 yaxis=dict(tickformat=",.0f" if dd_modo == "Montos (M$)" else ".1f"),
-                legend=dict(orientation="h", yanchor="top", y=-0.28, xanchor="center", x=0.5, title=""),
+                legend=dict(orientation="h", yanchor="bottom", y=1.03, xanchor="center", x=0.5, title=""),
             )
             st.plotly_chart(fig_dd, config={"displayModeBar": False})
 
@@ -1190,7 +1190,7 @@ with tab3:
 
         lk1, lk2, lk3, lk4 = st.columns(4)
         lk1.metric("Subsecretaría Ed. Superior 2027", f"{fmt_miles(tot_cap90)} M$", "Cap. 90 (Prog. 01 + 02 + 03)")
-        lk2.metric("Prog. 02 — Directo CUECH", f"{fmt_miles(tot_p02_cuech)} M$", f"Total P02: {fmt_mm(tot_p02)}")
+        lk2.metric("Prog. 02 — Directo CUECH", f"{fmt_miles(tot_p02_cuech)} M$", f"Total Prog. 02: {fmt_miles(tot_p02)} M$")
         lk3.metric(
             "AFD Estatales 2027 (24.03.196)",
             f"{fmt_miles(afd_ley27)} M$",
@@ -1222,11 +1222,11 @@ with tab3:
         fig_p02.update_layout(
             height=460,
             separators=",.",
-            margin=dict(l=10, r=125, t=15, b=60),
+            margin=dict(l=10, r=125, t=40, b=45),
             xaxis_title="Miles de pesos (M$)",
             xaxis=dict(tickformat=",.0f", tickangle=0, nticks=5, range=[0, max_p02 * 1.22]),
             yaxis_title="",
-            legend=dict(orientation="h", yanchor="top", y=-0.16, xanchor="center", x=0.5, title=""),
+            legend=dict(orientation="h", yanchor="bottom", y=1.02, xanchor="right", x=1, title=""),
         )
         st.plotly_chart(fig_p02, config={"displayModeBar": False})
 
@@ -1238,28 +1238,27 @@ with tab3:
         base_edit = ley_g[
             ((ley_g["programa"] == "02") & (ley_g["nivel"] == 3) & (ley_g["aplica_cuech"] == 1))
             | (ley_g["codigo_completo"].isin(["24.03.198", "24.03.200", "24.03.052", "24.03.802"]))
-        ][["programa", "codigo_completo", "denominacion", "monto_miles_pesos", "aplica_cuech"]].copy()
+        ][["programa", "codigo_completo", "denominacion", "monto_miles_pesos"]].copy()
         base_edit["escenario_usuario_m"] = base_edit["monto_miles_pesos"]
-        base_edit.columns = ["Prog.", "Código", "Asignación Ley 2027", "Proyecto Ley 2027 (M$)", "Directo CUECH", "Escenario / Indicación (M$)"]
+        base_edit.columns = ["Prog.", "Código", "Asignación Ley 2027", "Ley 2027 (M$)", "Escenario 2027 (M$)"]
 
         editado = st.data_editor(
             base_edit,
             hide_index=True,
-            disabled=["Prog.", "Código", "Asignación Ley 2027", "Proyecto Ley 2027 (M$)", "Directo CUECH"],
+            disabled=["Prog.", "Código", "Asignación Ley 2027", "Ley 2027 (M$)"],
             column_config={
                 "Prog.": st.column_config.TextColumn(width="small"),
                 "Código": st.column_config.TextColumn(width="small"),
-                "Asignación Ley 2027": st.column_config.TextColumn(width="large"),
-                "Proyecto Ley 2027 (M$)": st.column_config.NumberColumn(format="%d", width="medium"),
-                "Directo CUECH": st.column_config.CheckboxColumn(width="small"),
-                "Escenario / Indicación (M$)": st.column_config.NumberColumn(format="%d", step=100000, width="medium"),
+                "Asignación Ley 2027": st.column_config.TextColumn(width="medium"),
+                "Ley 2027 (M$)": st.column_config.NumberColumn(format="%d", width="small"),
+                "Escenario 2027 (M$)": st.column_config.NumberColumn(format="%d", step=100000, width="small"),
             },
             height=420,
         )
 
         # Resumen de contraste dinámico
-        dir_ley = editado[editado["Prog."] == "02"]["Proyecto Ley 2027 (M$)"].sum()
-        dir_usr = editado[editado["Prog."] == "02"]["Escenario / Indicación (M$)"].sum()
+        dir_ley = editado[editado["Prog."] == "02"]["Ley 2027 (M$)"].sum()
+        dir_usr = editado[editado["Prog."] == "02"]["Escenario 2027 (M$)"].sum()
         diff_dir = dir_usr - dir_ley
         cobertura_base = (dir_usr / s27_b * 100.0) if s27_b > 0 else 0.0
 
